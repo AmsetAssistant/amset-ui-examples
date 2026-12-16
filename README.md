@@ -9,8 +9,7 @@ React component library by AMSET:
 | [`vite-react`](./vite-react) | A small Vite + React app: app shell, a validated form, an optional **sign-in kept in a zustand store** with a private page, and **component tests** with Vitest and `@amset/ui/testing`. |
 | [`nextjs-app-router`](./nextjs-app-router) | A small shop on the Next.js App Router with **full SEO** from `@amset/ui/seo`: static product and blog pages, metadata, generated share pictures, JSON-LD, FAQ, `robots.txt`, `sitemap.xml`, a web manifest, and a form that posts to a Server Action. |
 
-This repository only shows how to **use** the library. The library itself is not here and is
-not open source (see [Licence](#licence)).
+This repository only shows how to **use** the library, which you install from npm.
 
 ## Run an example
 
@@ -139,9 +138,4 @@ Then `npx amset-ui doctor` tells you if something in the project is misconfigure
 ## Licence
 
 The example code in this repository is released under the [MIT licence](./LICENSE): copy it
-into your own projects as you like.
-
-`@amset/ui` itself is **proprietary**. You can install it from npm and use it, unmodified, in
-your own websites and applications, including commercial ones. You may not copy, modify,
-redistribute or reverse engineer it. The full terms ship with the package, in
-`node_modules/@amset/ui/LICENSE`.
+into your own projects as you like. `@amset/ui` has its own licence, included in the npm package.
