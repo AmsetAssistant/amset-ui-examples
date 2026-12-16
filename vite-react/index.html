@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Example app built with @amset/ui and Vite." />
+    <title>@amset/ui · Vite example</title>
+    <!-- Applies the saved theme BEFORE the first paint (it is INITIAL_THEME_SCRIPT from @amset/ui): without it, someone who picked dark would see a light flash on every load. -->
+    <script>(function(){try{var t=localStorage.getItem('amset-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t)}}catch(e){}})()</script>
+  </head>
+  <body class="amset-canvas">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

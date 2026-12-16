@@ -1,0 +1,6 @@
+@import '@amset/ui/styles/base.css';
+@import './amset-theme.css';
+
+body {
+  margin: 0;
+}

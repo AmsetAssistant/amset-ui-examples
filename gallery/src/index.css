@@ -1,0 +1,23 @@
+@import '@amset/ui/styles/base.css';
+@import './amset-theme.css';
+
+body {
+  margin: 0;
+}
+
+/* The artifact panel shows previews edge to edge, so a document preview brings its own margin. */
+.email-preview {
+  padding: var(--amset-space-5);
+}
+
+/* The menu in sentence case: every theme knob of the side menu is a CSS variable. */
+.amset-nav {
+  --amset-nav-label-transform: none;
+  --amset-nav-label-spacing: 0;
+  --amset-nav-icon-box: 1.75rem;
+}
+
+/* Four columns that share the full width, never narrower than the library's 15rem: --amset-board-column is the knob. */
+.sprint-board {
+  --amset-board-column: max(15rem, calc((100% - 3 * var(--amset-board-gap)) / 4));
+}

@@ -1,0 +1,48 @@
+/* Generado por "npx amset-ui theme" - no editar a mano.
+ * Va sin @layer a proposito: asi gana sobre la capa amset-ui sin !important.
+ * Importalo DESPUES de @amset/ui/styles.css. */
+:root {
+  --amset-accent: oklch(0.5 0.2152 262.88);
+  --amset-accent-hover: oklch(0.45 0.2152 262.88);
+  --amset-accent-active: oklch(0.4 0.1992 262.88);
+  --amset-accent-text: oklch(0.47 0.2152 262.88);
+  --amset-accent-soft: oklch(0.955 0.0212 262.88);
+  --amset-accent-ink: oklch(0.985 0.0068 262.88);
+  --amset-focus: oklch(0.5 0.2152 262.88);
+}
+
+[data-theme='dark'] {
+  --amset-accent: oklch(0.52 0.2152 262.88);
+  --amset-accent-hover: oklch(0.47 0.2152 262.88);
+  --amset-accent-active: oklch(0.42 0.2039 262.88);
+  --amset-accent-text: oklch(0.79 0.1058 262.88);
+  --amset-accent-soft: oklch(0.32 0.0793 262.88);
+  --amset-accent-ink: oklch(0.985 0.0068 262.88);
+  --amset-focus: oklch(0.79 0.1058 262.88);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --amset-accent: oklch(0.52 0.2152 262.88);
+    --amset-accent-hover: oklch(0.47 0.2152 262.88);
+    --amset-accent-active: oklch(0.42 0.2039 262.88);
+    --amset-accent-text: oklch(0.79 0.1058 262.88);
+    --amset-accent-soft: oklch(0.32 0.0793 262.88);
+    --amset-accent-ink: oklch(0.985 0.0068 262.88);
+    --amset-focus: oklch(0.79 0.1058 262.88);
+  }
+}
+
+@media print {
+  :root,
+  [data-theme='dark'],
+  :root:not([data-theme='light']) {
+    --amset-accent: oklch(0.5 0.2152 262.88);
+    --amset-accent-hover: oklch(0.45 0.2152 262.88);
+    --amset-accent-active: oklch(0.4 0.1992 262.88);
+    --amset-accent-text: oklch(0.47 0.2152 262.88);
+    --amset-accent-soft: oklch(0.955 0.0212 262.88);
+    --amset-accent-ink: oklch(0.985 0.0068 262.88);
+    --amset-focus: oklch(0.5 0.2152 262.88);
+  }
+}
