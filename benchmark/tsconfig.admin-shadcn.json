@@ -1,0 +1,10 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "paths": {
+      "@/*": ["./admin/shadcn/*"]
+    }
+  },
+  "include": ["admin/shadcn", "admin/shared", "apps/shared"],
+  "exclude": []
+}

@@ -8,7 +8,7 @@ React component library by AMSET, and the benchmark that weighs it against other
 | [`gallery`](./gallery) | **24 complete screens** (dashboard, CRM, invoices, kanban, analytics, planner, AI agents, chat, checkout, files, media, forms, developer tools...) using every public component, built with Vite + React, with sample data kept in memory. |
 | [`vite-react`](./vite-react) | A small Vite + React app: app shell, a validated form, an optional **sign-in kept in a zustand store** with a private page, and **component tests** with Vitest and `@amset-ui/react/testing`. |
 | [`nextjs-app-router`](./nextjs-app-router) | A small shop on the Next.js App Router with **full SEO** from `@amset-ui/react/seo`: static product and blog pages, metadata, generated share pictures, JSON-LD, FAQ, `robots.txt`, `sitemap.xml`, a web manifest, and a form that posts to a Server Action. |
-| [`benchmark`](./benchmark) | **The weight benchmark**: the same pieces and the same screen written with `@amset-ui/react`, react-aria-components, shadcn/ui, HeroUI, antd, MUI and Mantine, with pinned versions and the scripts that measure them. The numbers are in [`benchmark/RESULTS.md`](./benchmark/RESULTS.md). |
+| [`benchmark`](./benchmark) | **The weight benchmark**: the same pieces, the same screen and a whole admin panel written with `@amset-ui/react`, react-aria-components, shadcn/ui, HeroUI, antd, MUI and Mantine, with pinned versions and the scripts that measure them. The numbers are in [`benchmark/RESULTS.md`](./benchmark/RESULTS.md). |
 
 The library itself is not here: you install it from npm.
 
@@ -36,9 +36,10 @@ to regenerate the theme after changing `amset-ui.config.js`. Also:
 ## The benchmark
 
 `benchmark` is how the figures on [amsetui.com](https://amsetui.com/calidad/) are obtained, published so that anyone
-can repeat them. It measures three things: the gzip weight of asking each library for the same pieces, the same
+can repeat them. It measures four things: the gzip weight of asking each library for the same pieces, the same
 orders screen written with five of them and opened in a real Chromium (weight, hydration, a walkthrough by role and
-axe), and what each one leaves in `node_modules`.
+axe), what each one leaves in `node_modules`, and a whole admin panel (navigation, dashboard with a chart, orders,
+customers, settings) written with each of the five and measured the same way.
 
 ```bash
 cd amset-ui-examples/benchmark

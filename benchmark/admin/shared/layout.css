@@ -1,0 +1,85 @@
+/*
+ * Where the content of each page goes, the same in every app: placement only. The shell around it (top bar and
+ * sidebar), the colors and the typography belong to each library.
+ */
+.admin-page {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.admin-figures {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.admin-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+
+.admin-section {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+  min-width: 0;
+}
+
+.admin-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  align-items: end;
+}
+
+/* A search box and a filter side by side, not two full-width rows. */
+.admin-toolbar > * {
+  flex: 0 1 18rem;
+}
+
+.admin-toolbar > .admin-toolbar-end {
+  flex: 0 0 auto;
+  margin-inline-start: auto;
+  display: flex;
+  gap: 0.75rem;
+}
+
+.admin-person {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.admin-settings {
+  display: grid;
+  gap: 1rem;
+  max-width: 32rem;
+  padding-block: 1rem;
+}
+
+.admin-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: flex-start;
+}
+
+@media (max-width: 64rem) {
+  .admin-figures {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .admin-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

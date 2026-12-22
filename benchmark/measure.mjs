@@ -1,19 +1,22 @@
 /**
- * How much @amset-ui/react weighs next to its alternatives, in three measures:
+ * How much @amset-ui/react weighs next to its alternatives, in four measures:
  *
  *   1. Single pieces: the gzip of what ends up in the bundle of someone who asks each library for THE SAME thing
  *      (Button; Button + Select + DatePicker; Table). Vite in production mode, gzip, React left out: it belongs to
  *      the project.
  *   2. Equivalent apps: the same screen built with each library, built for real and opened in a real Chromium (see
  *      `apps.mjs`).
- *   3. What gets installed: the packages and the disk `npm install` leaves with each one, and which React it accepts
+ *   3. Full admin panels: a whole panel (shell, dashboard with a chart, orders, customers, settings) built with each
+ *      library and measured exactly like the apps of measure 2 (see `apps.mjs` and `exercise-admin.mjs`).
+ *   4. What gets installed: the packages and the disk `npm install` leaves with each one, and which React it accepts
  *      (see `install.mjs`).
  *
  *   npm ci && npx playwright install chromium && npm run measure
  *
  * Options: --json (the raw data), --write (rewrites RESULTS.md and results.json), --pieces (measure 1 only),
- * --install (measure 3 only, to look at it on its own), --local (weigh the local build of the library instead of the
- * package published on npm; only inside the library repository).
+ * --admins (measure 3 only), --install (measure 4 only, to look at it on its own), --only amset,mui (in measures 2 and
+ * 3, only those libraries and the baseline: for working on one app), --local (weigh the local build of the library
+ * instead of the package published on npm; only inside the library repository).
  */
 import { cpus } from 'node:os'
 import { writeFileSync } from 'node:fs'
@@ -21,7 +24,7 @@ import path from 'node:path'
 
 import { build } from 'vite'
 
-import { measureApps } from './apps.mjs'
+import { SUITES, measureApps } from './apps.mjs'
 import { measureInstalls } from './install.mjs'
 import { BUTTON, TABLE, TRIO, measuredVersions, renderReport } from './report.mjs'
 import { HERE, SHARED_VITE, WORK_DIR, gzipBytes, mantineStylesAudit, measuredAmset, prepareWorkDir, toKb } from './setup.mjs'
@@ -30,6 +33,8 @@ const AS_JSON = process.argv.includes('--json')
 const WRITE_REPORT = process.argv.includes('--write')
 const PIECES_ONLY = process.argv.includes('--pieces')
 const INSTALL_ONLY = process.argv.includes('--install')
+const ADMINS_ONLY = process.argv.includes('--admins')
+const ONLY_FLAG = '--only'
 const EXTERNAL = ['react', 'react-dom', 'react/jsx-runtime']
 const REPORT_FILE = 'RESULTS.md'
 const DATA_FILE = 'results.json'
@@ -218,7 +223,17 @@ async function measurePieces() {
   return pieces
 }
 
-function printApps(apps) {
+/** The libraries named after `--only`, separated by commas; none means all of them. */
+function onlyLibraries() {
+  const position = process.argv.indexOf(ONLY_FLAG)
+  if (position === -1) return []
+  const names = process.argv[position + 1]
+  if (names === undefined || names.startsWith('--')) throw new Error(`${ONLY_FLAG} needs the libraries to measure: ${ONLY_FLAG} amset,mui`)
+  return names.split(',')
+}
+
+function printApps(title, apps) {
+  console.log(title)
   for (const app of apps.results) {
     const total = app.onLoad.html.gzip + app.onLoad.js.gzip + app.onLoad.css.gzip
     const passed = app.behaviour.steps.filter((step) => step.ok).length
@@ -253,20 +268,29 @@ function environment(apps) {
   }
 }
 
-if (INSTALL_ONLY && WRITE_REPORT) throw new Error('--install is for looking at one measure on its own: it cannot be combined with --write')
+const only = onlyLibraries()
+const PARTIAL = INSTALL_ONLY || ADMINS_ONLY || only.length > 0
+if (PARTIAL && WRITE_REPORT) {
+  throw new Error('--install, --admins and --only are for looking at one measure on its own: they cannot be combined with --write')
+}
 prepareWorkDir()
-const pieces = INSTALL_ONLY ? [] : await measurePieces()
-const apps = PIECES_ONLY || INSTALL_ONLY ? null : await measureApps({ captureDir: process.env.BENCHMARK_CAPTURES, onProgress })
-if (apps !== null && !AS_JSON) printApps(apps)
-const install = PIECES_ONLY ? null : await measureInstalls({ onProgress })
+const captureDir = process.env.BENCHMARK_CAPTURES
+const pieces = INSTALL_ONLY || ADMINS_ONLY ? [] : await measurePieces()
+const withoutBrowser = PIECES_ONLY || INSTALL_ONLY
+const apps = withoutBrowser || ADMINS_ONLY ? null : await measureApps({ suite: SUITES.apps, only, captureDir, onProgress })
+if (apps !== null && !AS_JSON) printApps('Equivalent apps', apps)
+const admins = withoutBrowser ? null : await measureApps({ suite: SUITES.admin, only, captureDir, onProgress })
+if (admins !== null && !AS_JSON) printApps('Full admin panels', admins)
+const install = PIECES_ONLY || ADMINS_ONLY ? null : await measureInstalls({ onProgress })
 if (install !== null && !AS_JSON) printInstalls(install)
 const data = {
   date: new Date().toISOString().slice(0, 10),
   amset: measuredAmset(),
-  environment: environment(apps),
+  environment: environment(apps ?? admins),
   versions: measuredVersions(),
   pieces,
   apps,
+  admins,
   install,
 }
 if (AS_JSON) console.log(JSON.stringify(data, null, JSON_INDENT))

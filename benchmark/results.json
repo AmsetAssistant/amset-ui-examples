@@ -80,6 +80,18 @@
         {
           "name": "@tanstack/react-table",
           "version": "9.3.4"
+        },
+        {
+          "name": "recharts",
+          "version": "3.8.0"
+        },
+        {
+          "name": "sonner",
+          "version": "2.0.8"
+        },
+        {
+          "name": "next-themes",
+          "version": "0.4.6"
         }
       ]
     },
@@ -102,6 +114,18 @@
         {
           "name": "@ant-design/cssinjs",
           "version": "2.2.0"
+        },
+        {
+          "name": "dayjs",
+          "version": "1.11.23"
+        },
+        {
+          "name": "@ant-design/icons",
+          "version": "6.3.4"
+        },
+        {
+          "name": "@ant-design/plots",
+          "version": "2.6.8"
         }
       ]
     },
@@ -127,6 +151,14 @@
         {
           "name": "dayjs",
           "version": "1.11.23"
+        },
+        {
+          "name": "@mui/icons-material",
+          "version": "9.6.0"
+        },
+        {
+          "name": "@mui/x-charts",
+          "version": "9.20.0"
         }
       ]
     },
@@ -148,6 +180,22 @@
         {
           "name": "dayjs",
           "version": "1.11.23"
+        },
+        {
+          "name": "@mantine/notifications",
+          "version": "9.9.1"
+        },
+        {
+          "name": "@mantine/charts",
+          "version": "9.9.1"
+        },
+        {
+          "name": "recharts",
+          "version": "3.8.0"
+        },
+        {
+          "name": "@tabler/icons-react",
+          "version": "3.61.0"
         }
       ]
     },
@@ -398,12 +446,12 @@
         "id": "react",
         "name": "React, no library",
         "baseline": true,
-        "hydrationMs": 234.29999995231628,
+        "hydrationMs": 168,
         "hydrationRangeMs": [
-          16.700000047683716,
-          294.89999997615814
+          116.10000002384186,
+          193.20000004768372
         ],
-        "interactiveMs": 775.2999999523163,
+        "interactiveMs": 493.7000000476837,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -453,12 +501,12 @@
         "id": "amset",
         "name": "@amset-ui/react",
         "baseline": false,
-        "hydrationMs": 628.4000000953674,
+        "hydrationMs": 282.8000000715256,
         "hydrationRangeMs": [
-          399,
-          900.2000000476837
+          265.89999997615814,
+          314.39999997615814
         ],
-        "interactiveMs": 1659.5,
+        "interactiveMs": 960.3000000715256,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -533,12 +581,12 @@
         "id": "shadcn",
         "name": "shadcn/ui",
         "baseline": false,
-        "hydrationMs": 769.6999999284744,
+        "hydrationMs": 367.89999997615814,
         "hydrationRangeMs": [
-          616.7999999523163,
-          874.7999999523163
+          344.7999999523163,
+          447.8000000715256
         ],
-        "interactiveMs": 1823.6000000238419,
+        "interactiveMs": 1056.5,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -613,12 +661,12 @@
         "id": "mui",
         "name": "MUI",
         "baseline": false,
-        "hydrationMs": 985.7999999523163,
+        "hydrationMs": 529.6999999284744,
         "hydrationRangeMs": [
-          879.7000000476837,
-          1121.1000000238419
+          482.2999999523163,
+          638
         ],
-        "interactiveMs": 2448.100000023842,
+        "interactiveMs": 1370.1999999284744,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -693,12 +741,12 @@
         "id": "mantine",
         "name": "Mantine",
         "baseline": false,
-        "hydrationMs": 813.1999999284744,
+        "hydrationMs": 364.2000000476837,
         "hydrationRangeMs": [
-          678.3000000715256,
-          1121.8000000715256
+          335.89999997615814,
+          480.2000000476837
         ],
-        "interactiveMs": 1900.5999999046326,
+        "interactiveMs": 1090.3999999761581,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -773,12 +821,12 @@
         "id": "antd",
         "name": "antd",
         "baseline": false,
-        "hydrationMs": 2738.6999999284744,
+        "hydrationMs": 1679.2999999523163,
         "hydrationRangeMs": [
-          1810.3999999761581,
-          3274.899999976158
+          1505.8999999761581,
+          1745.5
         ],
-        "interactiveMs": 4394.5,
+        "interactiveMs": 2536.2000000476837,
         "hydrationErrors": [],
         "onLoad": {
           "html": {
@@ -842,6 +890,608 @@
             },
             {
               "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      }
+    ]
+  },
+  "admins": {
+    "runs": 15,
+    "cpuSlowdown": 4,
+    "chromium": "153.0.8010.12",
+    "results": [
+      {
+        "id": "react",
+        "name": "React, no library",
+        "baseline": true,
+        "hydrationMs": 169.19999992847443,
+        "hydrationRangeMs": [
+          119.39999997615814,
+          181.90000009536743
+        ],
+        "interactiveMs": 482.2999999523163,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 479,
+            "gzip": 313
+          },
+          "js": {
+            "raw": 220638,
+            "gzip": 68443
+          },
+          "css": {
+            "raw": 925,
+            "gzip": 352
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 479,
+            "gzip": 313
+          },
+          "js": {
+            "raw": 220638,
+            "gzip": 68443
+          },
+          "css": {
+            "raw": 925,
+            "gzip": 352
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "amset",
+        "name": "@amset-ui/react",
+        "baseline": false,
+        "hydrationMs": 333.40000009536743,
+        "hydrationRangeMs": [
+          308.60000002384186,
+          686.6000000238419
+        ],
+        "interactiveMs": 1165.7999999523163,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 18389,
+            "gzip": 3059
+          },
+          "js": {
+            "raw": 584342,
+            "gzip": 179457
+          },
+          "css": {
+            "raw": 287480,
+            "gzip": 41314
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 18389,
+            "gzip": 3059
+          },
+          "js": {
+            "raw": 584342,
+            "gzip": 179457
+          },
+          "css": {
+            "raw": 287480,
+            "gzip": 41314
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "The dashboard shows its figures, chart and latest orders",
+              "ok": true
+            },
+            {
+              "name": "Navigating to the orders page",
+              "ok": true
+            },
+            {
+              "name": "Searching narrows the table",
+              "ok": true
+            },
+            {
+              "name": "Filtering by status",
+              "ok": true
+            },
+            {
+              "name": "Submitting the new order empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Deleting two selected orders",
+              "ok": true
+            },
+            {
+              "name": "Editing a customer in the side panel",
+              "ok": true
+            },
+            {
+              "name": "The account menu opens the profile",
+              "ok": true
+            },
+            {
+              "name": "Changing and saving the settings",
+              "ok": true
+            },
+            {
+              "name": "The dashboard reflects what was done",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "shadcn",
+        "name": "shadcn/ui",
+        "baseline": false,
+        "hydrationMs": 331.60000002384186,
+        "hydrationRangeMs": [
+          311.09999990463257,
+          447.2999999523163
+        ],
+        "interactiveMs": 1327.6000000238419,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 31224,
+            "gzip": 4562
+          },
+          "js": {
+            "raw": 1006444,
+            "gzip": 308835
+          },
+          "css": {
+            "raw": 100150,
+            "gzip": 16116
+          },
+          "font": {
+            "raw": 29400,
+            "gzip": 29428
+          },
+          "files": 4
+        },
+        "afterUse": {
+          "html": {
+            "raw": 31224,
+            "gzip": 4562
+          },
+          "js": {
+            "raw": 1006444,
+            "gzip": 308835
+          },
+          "css": {
+            "raw": 100150,
+            "gzip": 16116
+          },
+          "font": {
+            "raw": 29400,
+            "gzip": 29428
+          },
+          "files": 4
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "The dashboard shows its figures, chart and latest orders",
+              "ok": true
+            },
+            {
+              "name": "Navigating to the orders page",
+              "ok": true
+            },
+            {
+              "name": "Searching narrows the table",
+              "ok": true
+            },
+            {
+              "name": "Filtering by status",
+              "ok": true
+            },
+            {
+              "name": "Submitting the new order empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Deleting two selected orders",
+              "ok": true
+            },
+            {
+              "name": "Editing a customer in the side panel",
+              "ok": true
+            },
+            {
+              "name": "The account menu opens the profile",
+              "ok": true
+            },
+            {
+              "name": "Changing and saving the settings",
+              "ok": true
+            },
+            {
+              "name": "The dashboard reflects what was done",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "mui",
+        "name": "MUI",
+        "baseline": false,
+        "hydrationMs": 461.2999999523163,
+        "hydrationRangeMs": [
+          446,
+          521
+        ],
+        "interactiveMs": 1486.1000000238419,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 44184,
+            "gzip": 6908
+          },
+          "js": {
+            "raw": 1082816,
+            "gzip": 329745
+          },
+          "css": {
+            "raw": 925,
+            "gzip": 352
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 44184,
+            "gzip": 6908
+          },
+          "js": {
+            "raw": 1082816,
+            "gzip": 329745
+          },
+          "css": {
+            "raw": 925,
+            "gzip": 352
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "The dashboard shows its figures, chart and latest orders",
+              "ok": true
+            },
+            {
+              "name": "Navigating to the orders page",
+              "ok": true
+            },
+            {
+              "name": "Searching narrows the table",
+              "ok": true
+            },
+            {
+              "name": "Filtering by status",
+              "ok": true
+            },
+            {
+              "name": "Submitting the new order empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Deleting two selected orders",
+              "ok": true
+            },
+            {
+              "name": "Editing a customer in the side panel",
+              "ok": true
+            },
+            {
+              "name": "The account menu opens the profile",
+              "ok": true
+            },
+            {
+              "name": "Changing and saving the settings",
+              "ok": true
+            },
+            {
+              "name": "The dashboard reflects what was done",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "mantine",
+        "name": "Mantine",
+        "baseline": false,
+        "hydrationMs": 353.5,
+        "hydrationRangeMs": [
+          342.1999999284744,
+          381.59999990463257
+        ],
+        "interactiveMs": 1344.1000000238419,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 23214,
+            "gzip": 3957
+          },
+          "js": {
+            "raw": 1047902,
+            "gzip": 310845
+          },
+          "css": {
+            "raw": 180130,
+            "gzip": 25975
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 23214,
+            "gzip": 3957
+          },
+          "js": {
+            "raw": 1047902,
+            "gzip": 310845
+          },
+          "css": {
+            "raw": 180130,
+            "gzip": 25975
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "The dashboard shows its figures, chart and latest orders",
+              "ok": true
+            },
+            {
+              "name": "Navigating to the orders page",
+              "ok": true
+            },
+            {
+              "name": "Searching narrows the table",
+              "ok": true
+            },
+            {
+              "name": "Filtering by status",
+              "ok": true
+            },
+            {
+              "name": "Submitting the new order empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Deleting two selected orders",
+              "ok": true
+            },
+            {
+              "name": "Editing a customer in the side panel",
+              "ok": true
+            },
+            {
+              "name": "The account menu opens the profile",
+              "ok": true
+            },
+            {
+              "name": "Changing and saving the settings",
+              "ok": true
+            },
+            {
+              "name": "The dashboard reflects what was done",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "antd",
+        "name": "antd",
+        "baseline": false,
+        "hydrationMs": 1241.7999999523163,
+        "hydrationRangeMs": [
+          1197.9000000953674,
+          1335.7999999523163
+        ],
+        "interactiveMs": 2982.2999999523163,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 207998,
+            "gzip": 24860
+          },
+          "js": {
+            "raw": 2702957,
+            "gzip": 814430
+          },
+          "css": {
+            "raw": 3911,
+            "gzip": 1397
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 207998,
+            "gzip": 24860
+          },
+          "js": {
+            "raw": 2702957,
+            "gzip": 814430
+          },
+          "css": {
+            "raw": 3911,
+            "gzip": 1397
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "The dashboard shows its figures, chart and latest orders",
+              "ok": true
+            },
+            {
+              "name": "Navigating to the orders page",
+              "ok": true
+            },
+            {
+              "name": "Searching narrows the table",
+              "ok": true
+            },
+            {
+              "name": "Filtering by status",
+              "ok": true
+            },
+            {
+              "name": "Submitting the new order empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Deleting two selected orders",
+              "ok": true
+            },
+            {
+              "name": "Editing a customer in the side panel",
+              "ok": true
+            },
+            {
+              "name": "The account menu opens the profile",
+              "ok": true
+            },
+            {
+              "name": "Changing and saving the settings",
+              "ok": true
+            },
+            {
+              "name": "The dashboard reflects what was done",
               "ok": true
             }
           ],

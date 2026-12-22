@@ -1,7 +1,7 @@
 # Weight benchmark
 
 How much `@amset-ui/react` weighs next to react-aria-components, shadcn/ui, HeroUI, antd, MUI and Mantine, measured in
-three ways:
+four ways:
 
 1. **Single pieces**: the gzip of what ends up in the bundle of someone who asks each library for **the same thing**
    (`Button`; `Button` + `Select` + `DatePicker`; `Table`).
@@ -10,6 +10,10 @@ three ways:
    Chromium and walked through with the same script.
 3. **What gets installed**: how many packages and how much disk each one leaves in `node_modules`, and which versions
    of React it accepts.
+4. **Full admin panels**: a whole admin panel (a shell with navigation and an account menu, a dashboard with a chart,
+   an orders page with a sortable table and a dialog, a customers page with a side panel, a settings page with tabs)
+   written with each of the five libraries, measured like the equivalent apps: weight, hydration, a thirteen-step
+   walkthrough by role and accessible name, and axe in nine states.
 
 The numbers are in [RESULTS.md](RESULTS.md), with the date, the versions and what they do not say, and the raw data
 behind every table is in [results.json](results.json). The benchmark writes both files: they are never edited by hand.
@@ -34,11 +38,13 @@ Other ways to run it:
 npm run measure -- --write      # also rewrites RESULTS.md and results.json
 npm run measure -- --pieces     # only the single pieces (a few seconds)
 npm run measure -- --install    # only what gets installed (a few minutes: it downloads every library from npm)
+npm run measure -- --admins     # only the full admin panels
+npm run measure -- --only amset,mui   # only some libraries (ids: react, amset, shadcn, mui, mantine, antd)
 npm run measure -- --json       # the raw data
 ```
 
-`--pieces` and `--install` cannot be combined with `--write`: the report is written with the three measures of the same
-run.
+`--pieces`, `--install`, `--admins` and `--only` cannot be combined with `--write`: the report is written with the
+four measures of the same run.
 
 By default the library that gets weighed is the `@amset-ui/react` **published on npm**, at the version pinned in
 `package.json`: the same files anyone gets with `npm install`. To measure another version, change that line and run
@@ -132,6 +138,22 @@ in English.
 - **Validation on submit**: errors are computed when «Añadir pedido» is pressed, not while typing. Each library commits
   the value of a field at a different moment (on keystroke or on leaving) and live validation made the form shift
   under the pointer in some and not in others.
+
+### Full admin panels (`admin/`, `exercise-admin.mjs`)
+
+- `admin/shared/` holds what does not belong to a library: the data (orders, customers, twelve months of revenue), the
+  state and validation of the four pages, the routing (the hash of the address, with real `<a href>` links) and the
+  texts. `admin/<library>/` draws the panel with the pieces of each one; `server.tsx` and `client.tsx` render and
+  hydrate it as in the equivalent apps. `admin/react/` is the baseline: a heading.
+- Each library uses its own piece for everything it has. Where it has none (the chart, the icons, the notices) it uses
+  the companion its documentation points to, and `RESULTS.md` lists them in the versions table.
+- **Walkthrough** (`exercise-admin.mjs`): thirteen steps through Dashboard, Orders, Customers and Settings: read the
+  dashboard, go to orders, search, filter by status, submit an empty order, add a valid one, sort, paginate, delete two
+  selected, edit a customer in the side panel, open the profile from the account menu, change and save the settings,
+  and check that the dashboard reflects all of it. Everything is found by role and accessible name; what cannot be
+  found that way is a failed step.
+- Same adaptations as in the equivalent apps (sorting headers, contrast fixes through each theme), plus those listed in
+  the code of each panel and in the caveats of `RESULTS.md`. antd is clicked by class in its option lists.
 
 ### What gets installed (`install.mjs`)
 

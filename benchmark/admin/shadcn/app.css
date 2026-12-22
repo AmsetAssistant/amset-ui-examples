@@ -1,0 +1,22 @@
+/*
+ * The shadcn stylesheet (`index.css`) is the one its installer generates and is left untouched. This only tells
+ * Tailwind where the classes of this app are: the benchmark builds from a working folder and would not find them
+ * without it.
+ */
+@import './index.css';
+@source './**/*.tsx';
+
+/*
+ * AA contrast, and nothing else. The initials of the generated avatar are `--muted-foreground` on `--muted`: 4.34:1
+ * at 12 px, measured with axe on every page of this panel (the account button and the customers table). The muted
+ * text goes one step down the same Tailwind scale, neutral 600 instead of neutral 500. It is listed in the caveats
+ * of the benchmark. Only the light theme is touched, the one the benchmark renders.
+ *
+ * And the same fix `apps/shadcn` carries, for the same reason: the generated destructive button is red text on that
+ * red at 10 %. axe flags the two of this panel, «Eliminar seleccionados» (4.0:1, measured here) and the action of the
+ * confirmation. One step darker on the same scale, red 700 instead of red 600.
+ */
+:root {
+  --muted-foreground: oklch(0.439 0 0);
+  --destructive: oklch(0.505 0.213 27.518);
+}

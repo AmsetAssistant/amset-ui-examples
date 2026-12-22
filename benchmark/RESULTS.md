@@ -43,12 +43,12 @@ the same file for all of them; the only thing that changes is the library.
 
 | App | Total on load (gzip) | Over the baseline | JS (gzip) | CSS (gzip) | HTML (gzip) | Uncompressed JS (what gets parsed) | After using all of it (gzip) | Hydration, median (min–max) | Walkthrough | axe |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|:---:|:---:|
-| React, no library | 66.9 KB | — | 66.4 KB | 0.2 KB | 0.3 KB | 214.5 KB | 66.9 KB | 234 ms (17–295) | — | 0 |
-| **@amset-ui/react** | 169.5 KB | +102.6 KB | 143.6 KB | 23.4 KB | 2.6 KB | 464.4 KB | 169.5 KB | 628 ms (399–900) | 6/6 | 0 |
-| shadcn/ui | 173.2 KB | +106.3 KB | 160.6 KB | 9.5 KB | 3.1 KB | 498.7 KB | 173.2 KB | 770 ms (617–875) | 6/6 | 0 |
-| MUI | 209.0 KB | +142.1 KB | 200.2 KB | 0.2 KB | 8.6 KB | 650.8 KB | 209.0 KB | 986 ms (880–1,121) | 6/6 | 0 |
-| Mantine | 172.4 KB | +105.5 KB | 152.9 KB | 15.5 KB | 4.0 KB | 498.4 KB | 172.4 KB | 813 ms (678–1,122) | 6/6 | 0 |
-| antd | 372.5 KB | +305.6 KB | 328.4 KB | 0.2 KB | 43.8 KB | 1,044.4 KB | 372.5 KB | 2,739 ms (1,810–3,275) | 6/6 | 0 |
+| React, no library | 66.9 KB | — | 66.4 KB | 0.2 KB | 0.3 KB | 214.5 KB | 66.9 KB | 168 ms (116–193) | — | 0 |
+| **@amset-ui/react** | 169.5 KB | +102.6 KB | 143.6 KB | 23.4 KB | 2.6 KB | 464.4 KB | 169.5 KB | 283 ms (266–314) | 6/6 | 0 |
+| shadcn/ui | 173.2 KB | +106.3 KB | 160.6 KB | 9.5 KB | 3.1 KB | 498.7 KB | 173.2 KB | 368 ms (345–448) | 6/6 | 0 |
+| MUI | 209.0 KB | +142.1 KB | 200.2 KB | 0.2 KB | 8.6 KB | 650.8 KB | 209.0 KB | 530 ms (482–638) | 6/6 | 0 |
+| Mantine | 172.4 KB | +105.5 KB | 152.9 KB | 15.5 KB | 4.0 KB | 498.4 KB | 172.4 KB | 364 ms (336–480) | 6/6 | 0 |
+| antd | 372.5 KB | +305.6 KB | 328.4 KB | 0.2 KB | 43.8 KB | 1,044.4 KB | 372.5 KB | 1,679 ms (1,506–1,746) | 6/6 | 0 |
 
 shadcn/ui also downloads 28.7 KB of its default font, which are not in the total: a `.woff2` is already compressed, and a project built with any of the others that wanted its own font would download it just the same.
 
@@ -70,6 +70,56 @@ shadcn/ui also downloads 28.7 KB of its default font, which are not in the total
 ### Failures and warnings
 
 None: every app passes the whole walkthrough, axe finds nothing and there are no hydration warnings or console errors.
+
+## Full admin panels
+
+The screen above is one form and one table. This is a whole admin panel built with each library, which is what they
+are used for: a shell with a side navigation, a top bar and an account menu; a dashboard with four figures, a chart of
+revenue by month, a breakdown by status and the latest orders; an orders page with search, a status filter, a sortable
+and paginated table with row selection, a dialog to add an order with validation and a confirmation before deleting; a
+customers page with a side panel to edit one; and a settings page with tabs, switches, a radio group and a notification
+on saving. Data, state, validation, routing and texts are the same files for all of them (`admin/shared`); the only
+thing that changes is the library. Each one uses its own pieces for everything it has and, where it has none (the
+chart, the icons, the notifications), the companion its own documentation points to: which ones is in the versions
+table and in the README.
+
+| App | Total on load (gzip) | Over the baseline | JS (gzip) | CSS (gzip) | HTML (gzip) | Uncompressed JS (what gets parsed) | After using all of it (gzip) | Hydration, median (min–max) | Walkthrough | axe |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|:---:|:---:|
+| React, no library | 67.5 KB | — | 66.8 KB | 0.3 KB | 0.3 KB | 215.5 KB | 67.5 KB | 169 ms (119–182) | — | 0 |
+| **@amset-ui/react** | 218.6 KB | +151.1 KB | 175.3 KB | 40.3 KB | 3.0 KB | 570.6 KB | 218.6 KB | 333 ms (309–687) | 13/13 | 0 |
+| shadcn/ui | 321.8 KB | +254.3 KB | 301.6 KB | 15.7 KB | 4.5 KB | 982.9 KB | 321.8 KB | 332 ms (311–447) | 13/13 | 0 |
+| MUI | 329.1 KB | +261.6 KB | 322.0 KB | 0.3 KB | 6.7 KB | 1,057.4 KB | 329.1 KB | 461 ms (446–521) | 13/13 | 0 |
+| Mantine | 332.8 KB | +265.3 KB | 303.6 KB | 25.4 KB | 3.9 KB | 1,023.3 KB | 332.8 KB | 354 ms (342–382) | 13/13 | 0 |
+| antd | 821.0 KB | +753.5 KB | 795.3 KB | 1.4 KB | 24.3 KB | 2,639.6 KB | 821.0 KB | 1,242 ms (1,198–1,336) | 13/13 | 0 |
+
+shadcn/ui also downloads 28.7 KB of its default font, which are not in the total: a `.woff2` is already compressed, and a project built with any of the others that wanted its own font would download it just the same.
+
+The columns are the ones of the table above, measured the same way (15 loads, CPU ×4), with the same
+baseline: a page that only hydrates a heading. What changes:
+
+- **Walkthrough**: the steps of `exercise-admin.mjs`, each control found by its role and its accessible name:
+
+  1. The dashboard shows its figures, chart and latest orders
+  2. Navigating to the orders page
+  3. Searching narrows the table
+  4. Filtering by status
+  5. Submitting the new order empty flags the errors
+  6. A valid order enters the table
+  7. Sorting by amount, ascending and descending
+  8. Going to the next page
+  9. Deleting two selected orders
+  10. Editing a customer in the side panel
+  11. The account menu opens the profile
+  12. Changing and saving the settings
+  13. The dashboard reflects what was done
+
+- **axe**: nodes failing WCAG 2.1 A/AA in nine states: on load, the orders page, the new order dialog with its errors,
+  the delete confirmation, the customers page, the side panel, the account menu, the settings page and its appearance
+  tab.
+
+### Failures and warnings
+
+None: every panel passes the whole walkthrough, axe finds nothing and there are no hydration warnings or console errors.
 
 ## What gets installed
 
@@ -102,11 +152,11 @@ always installed from npm here, also when the bundles are measured with a local 
 |---|---|
 | @amset-ui/react | @amset-ui/react 0.50.0 |
 | react-aria-components | react-aria-components 1.23.0 |
-| shadcn/ui | shadcn 4.24.1, @base-ui/react 1.10.0, class-variance-authority 0.7.1, cn 0.5.2, lucide-react 1.94.0, react-day-picker 10.0.3, date-fns 4.4.0, tailwindcss 4.3.5, @tailwindcss/vite 4.3.5, tw-animate-css 1.5.0, @fontsource-variable/geist 5.3.1, @tanstack/react-table 9.3.4 |
+| shadcn/ui | shadcn 4.24.1, @base-ui/react 1.10.0, class-variance-authority 0.7.1, cn 0.5.2, lucide-react 1.94.0, react-day-picker 10.0.3, date-fns 4.4.0, tailwindcss 4.3.5, @tailwindcss/vite 4.3.5, tw-animate-css 1.5.0, @fontsource-variable/geist 5.3.1, @tanstack/react-table 9.3.4, recharts 3.8.0, sonner 2.0.8, next-themes 0.4.6 |
 | HeroUI | @heroui/react 3.2.9 |
-| antd | antd 6.7.4, @ant-design/cssinjs 2.2.0 |
-| MUI | @mui/material 9.6.0, @mui/x-date-pickers 9.20.0, @emotion/react 11.14.0, @emotion/styled 11.14.1, dayjs 1.11.23 |
-| Mantine | @mantine/core 9.9.1, @mantine/dates 9.9.1, @mantine/hooks 9.9.1, dayjs 1.11.23 |
+| antd | antd 6.7.4, @ant-design/cssinjs 2.2.0, dayjs 1.11.23, @ant-design/icons 6.3.4, @ant-design/plots 2.6.8 |
+| MUI | @mui/material 9.6.0, @mui/x-date-pickers 9.20.0, @emotion/react 11.14.0, @emotion/styled 11.14.1, dayjs 1.11.23, @mui/icons-material 9.6.0, @mui/x-charts 9.20.0 |
+| Mantine | @mantine/core 9.9.1, @mantine/dates 9.9.1, @mantine/hooks 9.9.1, dayjs 1.11.23, @mantine/notifications 9.9.1, @mantine/charts 9.9.1, recharts 3.8.0, @tabler/icons-react 3.61.0 |
 | Shared by all | react 19.3.1, react-dom 19.3.1, vite 8.4.5, playwright 1.63.0, axe-core 4.14.1 |
 
 ## What these tables do not say
@@ -139,8 +189,22 @@ always installed from npm here, also when the bundles are measured with a local 
   catalogue is loaded. The others carry their own locale provider too.
 - **antd cannot be walked entirely by role**: the list you see has no `role=option` (the accessible one is a hidden
   copy that only exposes part of the options). The script clicks the option by its class; it is the only exception and
-  it is in `exercise.mjs`. Besides, the required asterisk becomes part of each field's name (“* Cliente”) and the
+  it is in `exercise.mjs` and, for the panel, in `exercise-admin.mjs`. Besides, the required asterisk becomes part of each field's name (“* Cliente”) and the
   buttons of its number field are announced in English even though the language is Spanish.
+- **The panels change a few more things for contrast, and each change is in the code with its reason.** MUI: the
+  `contrastThreshold` of its palette at 4.5 and a darker gray for the avatar. Mantine: `primaryShade`, the `dot`
+  variant of its badge, the `filled` variant of the navigation links and `withInitialFocusPlaceholder={false}` in the
+  menu, which axe flags as a menu with a child that is not an item. antd: its blue, green and gold from a darker step
+  of its own palette, the pale backgrounds of the tags and the hover of the primary button. shadcn:
+  `--muted-foreground` and `--destructive` one step darker, which also darkens every muted text of the panel. Where a
+  library ships a piece with an English accessible name (the close button of a dialog, the toggle of the sidebar, the
+  region of the notices), the panel gives it a Spanish name or, when `admin/shared` has no Spanish text for it, takes
+  the button out and leaves Cancel to close.
+- **Each panel brings its own companions, and they weigh.** The chart is `@mui/x-charts` in MUI, `@mantine/charts`
+  (recharts) in Mantine, `@ant-design/plots` in antd and `recharts` behind the `chart` of shadcn; @amset-ui/react draws
+  it with its own `BarChart` and brings no extra package. The icons are `lucide-react`, `@mui/icons-material`,
+  `@tabler/icons-react` and `@ant-design/icons`. A bigger gap between two panels can come from one of those and not
+  from the library itself: the versions table lists them all.
 - **@amset-ui/react renders the table as a `grid`**: it is sorted by pressing the header itself, which is what that
   ARIA pattern asks for. MUI, Mantine and shadcn put a button inside the header. Both are valid.
 - **Hydration time depends on the machine** and varies between runs: it is good for comparing the apps of one run with

@@ -10,6 +10,9 @@
  *   5. The screen is walked through with the same script for all of them, running axe in each state.
  *
  * The screen itself is in Spanish on purpose (see the README): `exercise.mjs` looks for those texts.
+ *
+ * There are two suites, measured the same way: `apps` is that one screen and `admin` is a whole admin panel (a shell
+ * with navigation, a dashboard with a chart, orders, customers and settings), walked through by `exercise-admin.mjs`.
  */
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { createServer } from 'node:http'
@@ -21,8 +24,18 @@ import tailwindcss from '@tailwindcss/vite'
 import { chromium } from 'playwright'
 import { build } from 'vite'
 
+import { exerciseAdmin } from './exercise-admin.mjs'
 import { exercise } from './exercise.mjs'
 import { HERE, SHARED_VITE, WORK_DIR, gzipBytes, mantineStylesAudit } from './setup.mjs'
+
+/**
+ * What changes between the two suites: the folder with one app per library, the title of the page, the prefix of
+ * its captures and the script that walks through it.
+ */
+export const SUITES = {
+  apps: { id: 'apps', folder: 'apps', title: 'Pedidos', capture: 'app', exercise },
+  admin: { id: 'admin', folder: 'admin', title: 'Panel', capture: 'admin', exercise: exerciseAdmin },
+}
 
 export const APPS = [
   { id: 'react', name: 'React, no library', baseline: true },
@@ -51,13 +64,13 @@ function pluginsFor(app, onAudit) {
   return []
 }
 
-function htmlShell(app, clientEntry) {
+function htmlShell(app, clientEntry, suite) {
   return `<!doctype html>
 <html lang="es" data-theme="light">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Pedidos · ${app.name}</title>
+    <title>${suite.title} · ${app.name}</title>
     <!--app-head-->
   </head>
   <body>
@@ -68,23 +81,30 @@ function htmlShell(app, clientEntry) {
 `
 }
 
-export async function buildApp(app) {
-  const appRoot = path.join(WORK_DIR, 'apps', app.id)
-  const source = path.join(HERE, 'apps', app.id)
+/** Each suite has its own shadcn project, so `@/components/ui/...` points at the one of the suite being built. */
+function viteFor(suite) {
+  const alias = { ...SHARED_VITE.resolve.alias, '@': path.join(HERE, suite.folder, 'shadcn') }
+  return { ...SHARED_VITE, resolve: { alias } }
+}
+
+export async function buildApp(app, suite = SUITES.apps) {
+  const appRoot = path.join(WORK_DIR, suite.folder, app.id)
+  const source = path.join(HERE, suite.folder, app.id)
+  const shared = viteFor(suite)
   mkdirSync(appRoot, { recursive: true })
   const clientEntry = path.relative(appRoot, path.join(source, 'client.tsx')).replaceAll('\\', '/')
-  writeFileSync(path.join(appRoot, 'index.html'), htmlShell(app, clientEntry))
+  writeFileSync(path.join(appRoot, 'index.html'), htmlShell(app, clientEntry, suite))
   const outDir = path.join(appRoot, 'dist')
   let audit = null
   const plugins = pluginsFor(app, (result) => { audit = result })
-  await build({ ...SHARED_VITE, root: appRoot, plugins, build: { outDir, emptyOutDir: true } })
+  await build({ ...shared, root: appRoot, plugins, build: { outDir, emptyOutDir: true } })
   if (audit !== null && (audit.missing.length > 0 || audit.extra.length > 0)) {
     const list = (names) => (names.length === 0 ? '-' : names.join(', '))
     throw new Error(`The Mantine sheets do not match what the app uses. Missing: ${list(audit.missing)}. Extra: ${list(audit.extra)}`)
   }
   const serverDir = path.join(appRoot, 'server')
   await build({
-    ...SHARED_VITE,
+    ...shared,
     root: appRoot,
     ssr: { noExternal: true },
     build: {
@@ -247,7 +267,7 @@ async function axeViolations(page) {
   }))
 }
 
-async function walkWholeScreen(browser, url, app, captureDir) {
+async function walkWholeScreen(browser, url, app, suite, captureDir) {
   const context = await browser.newContext({ viewport: { width: 1280, height: 900 } })
   const page = await context.newPage()
   const consoleErrors = []
@@ -259,22 +279,31 @@ async function walkWholeScreen(browser, url, app, captureDir) {
   await page.goto(url, { waitUntil: 'networkidle' })
   await waitForHydration(page)
   const onLoad = sumTransfers(transfers)
-  if (captureDir !== undefined) await page.screenshot({ path: path.join(captureDir, `app-${app.id}.png`), fullPage: true })
-  const behaviour = app.baseline ? { steps: [], axe: await axeViolations(page) } : await exercise(page, app.id, axeViolations, captureDir)
+  if (captureDir !== undefined) {
+    await page.screenshot({ path: path.join(captureDir, `${suite.capture}-${app.id}.png`), fullPage: true })
+  }
+  const behaviour = app.baseline
+    ? { steps: [], axe: await axeViolations(page) }
+    : await suite.exercise(page, app.id, axeViolations, captureDir)
   await page.waitForLoadState('networkidle')
   const afterUse = sumTransfers(transfers)
   await context.close()
   return { onLoad, afterUse, behaviour, consoleErrors }
 }
 
-export async function measureApps({ captureDir, onProgress }) {
+/**
+ * `only` narrows the run to some libraries (and the baseline, which is always there to compare against): it is for
+ * working on one app, not for publishing figures.
+ */
+export async function measureApps({ suite = SUITES.apps, only = [], captureDir, onProgress }) {
+  const chosen = APPS.filter((app) => only.length === 0 || app.baseline === true || only.includes(app.id))
   const browser = await chromium.launch()
   const browserVersion = browser.version()
   const servers = []
   try {
-    for (const app of APPS) {
+    for (const app of chosen) {
       onProgress?.(`building ${app.name}`)
-      const server = await serve(await buildApp(app))
+      const server = await serve(await buildApp(app, suite))
       servers.push({ app, ...server })
     }
     onProgress?.(`hydrating, ${String(HYDRATION_RUNS)} rounds`)
@@ -282,7 +311,7 @@ export async function measureApps({ captureDir, onProgress }) {
     const results = []
     for (const { app, url } of servers) {
       onProgress?.(`walking through ${app.name}`)
-      const usage = await walkWholeScreen(browser, url, app, captureDir)
+      const usage = await walkWholeScreen(browser, url, app, suite, captureDir)
       results.push({ id: app.id, name: app.name, baseline: app.baseline === true, ...hydration.get(app.id), ...usage })
     }
     return { runs: HYDRATION_RUNS, cpuSlowdown: CPU_SLOWDOWN, chromium: browserVersion, results }

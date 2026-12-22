@@ -17,5 +17,6 @@
       "@/*": ["./apps/shadcn/*"]
     }
   },
-  "include": ["apps"]
+  "include": ["apps", "admin"],
+  "exclude": ["admin/shadcn"]
 }

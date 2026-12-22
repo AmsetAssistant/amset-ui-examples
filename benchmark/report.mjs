@@ -13,7 +13,10 @@ const LIBRARIES = [AMSET, 'react-aria-components', 'shadcn/ui', 'HeroUI', 'antd'
 
 const COMMON = 'Shared by all'
 
-/** The packages measured for each one, for the versions table. */
+/**
+ * The packages measured for each one, for the versions table. The last ones of shadcn, antd, MUI and Mantine are
+ * only in their admin panel: the chart, the icons and the notifications each one's documentation points to.
+ */
 const PACKAGES = {
   [AMSET]: [AMSET],
   'react-aria-components': ['react-aria-components'],
@@ -30,11 +33,31 @@ const PACKAGES = {
     'tw-animate-css',
     '@fontsource-variable/geist',
     '@tanstack/react-table',
+    'recharts',
+    'sonner',
+    'next-themes',
   ],
   HeroUI: ['@heroui/react'],
-  antd: ['antd', '@ant-design/cssinjs'],
-  MUI: ['@mui/material', '@mui/x-date-pickers', '@emotion/react', '@emotion/styled', 'dayjs'],
-  Mantine: ['@mantine/core', '@mantine/dates', '@mantine/hooks', 'dayjs'],
+  antd: ['antd', '@ant-design/cssinjs', 'dayjs', '@ant-design/icons', '@ant-design/plots'],
+  MUI: [
+    '@mui/material',
+    '@mui/x-date-pickers',
+    '@emotion/react',
+    '@emotion/styled',
+    'dayjs',
+    '@mui/icons-material',
+    '@mui/x-charts',
+  ],
+  Mantine: [
+    '@mantine/core',
+    '@mantine/dates',
+    '@mantine/hooks',
+    'dayjs',
+    '@mantine/notifications',
+    '@mantine/charts',
+    'recharts',
+    '@tabler/icons-react',
+  ],
   [COMMON]: ['react', 'react-dom', 'vite', 'playwright', 'axe-core'],
 }
 
@@ -142,7 +165,7 @@ function appsTable(apps) {
   return [header, rule, ...rows.map((row) => `| ${row} |`)].join('\n')
 }
 
-function failures(apps) {
+function failures(apps, what = 'app') {
   const lines = []
   for (const app of apps.results) {
     for (const step of app.behaviour.steps.filter((item) => !item.ok)) lines.push(`- ${app.name}, “${step.name}”: ${step.error}`)
@@ -150,7 +173,8 @@ function failures(apps) {
     for (const error of app.hydrationErrors) lines.push(`- ${app.name}, hydration: ${error}`)
     for (const error of app.consoleErrors) lines.push(`- ${app.name}, console: ${error}`)
   }
-  return lines.length === 0 ? 'None: every app passes the whole walkthrough, axe finds nothing and there are no hydration warnings or console errors.' : lines.join('\n')
+  if (lines.length > 0) return lines.join('\n')
+  return `None: every ${what} passes the whole walkthrough, axe finds nothing and there are no hydration warnings or console errors.`
 }
 
 /** Fonts are kept out of the total: each app that ships one says how much it downloads. */
@@ -269,6 +293,46 @@ ${failures(apps)}
 `
 }
 
+/** The steps of the walkthrough as a numbered list, taken from the first panel that ran it: they are the same for all. */
+function walkthroughSteps(admins) {
+  const walked = admins.results.find((app) => !app.baseline)
+  if (walked === undefined) return ''
+  return walked.behaviour.steps.map((step, index) => `  ${String(index + 1)}. ${step.name}`).join('\n')
+}
+
+function adminsSection(admins) {
+  if (admins === null || admins === undefined) return '## Full admin panels\n\nNot measured in this run (`--pieces`).\n'
+  return `## Full admin panels
+
+The screen above is one form and one table. This is a whole admin panel built with each library, which is what they
+are used for: a shell with a side navigation, a top bar and an account menu; a dashboard with four figures, a chart of
+revenue by month, a breakdown by status and the latest orders; an orders page with search, a status filter, a sortable
+and paginated table with row selection, a dialog to add an order with validation and a confirmation before deleting; a
+customers page with a side panel to edit one; and a settings page with tabs, switches, a radio group and a notification
+on saving. Data, state, validation, routing and texts are the same files for all of them (\`admin/shared\`); the only
+thing that changes is the library. Each one uses its own pieces for everything it has and, where it has none (the
+chart, the icons, the notifications), the companion its own documentation points to: which ones is in the versions
+table and in the README.
+
+${appsTable(admins)}
+${fontNotes(admins)}
+The columns are the ones of the table above, measured the same way (${String(admins.runs)} loads, CPU ×${String(admins.cpuSlowdown)}), with the same
+baseline: a page that only hydrates a heading. What changes:
+
+- **Walkthrough**: the steps of \`exercise-admin.mjs\`, each control found by its role and its accessible name:
+
+${walkthroughSteps(admins)}
+
+- **axe**: nodes failing WCAG 2.1 A/AA in nine states: on load, the orders page, the new order dialog with its errors,
+  the delete confirmation, the customers page, the side panel, the account menu, the settings page and its appearance
+  tab.
+
+### Failures and warnings
+
+${failures(admins, 'panel')}
+`
+}
+
 export function renderReport(data) {
   return `# Weight benchmark results
 
@@ -301,6 +365,7 @@ ${deferredNotes(data.pieces)}
   would weigh more. Its \`Table\` is \`Table\` + \`Pagination\`: it neither sorts nor paginates on its own.
 
 ${appsSection(data.apps)}
+${adminsSection(data.admins)}
 ${installSection(data.install)}
 ## Versions
 
@@ -336,8 +401,22 @@ ${versionsTable(data.versions)}
   catalogue is loaded. The others carry their own locale provider too.
 - **antd cannot be walked entirely by role**: the list you see has no \`role=option\` (the accessible one is a hidden
   copy that only exposes part of the options). The script clicks the option by its class; it is the only exception and
-  it is in \`exercise.mjs\`. Besides, the required asterisk becomes part of each field's name (“* Cliente”) and the
+  it is in \`exercise.mjs\` and, for the panel, in \`exercise-admin.mjs\`. Besides, the required asterisk becomes part of each field's name (“* Cliente”) and the
   buttons of its number field are announced in English even though the language is Spanish.
+- **The panels change a few more things for contrast, and each change is in the code with its reason.** MUI: the
+  \`contrastThreshold\` of its palette at 4.5 and a darker gray for the avatar. Mantine: \`primaryShade\`, the \`dot\`
+  variant of its badge, the \`filled\` variant of the navigation links and \`withInitialFocusPlaceholder={false}\` in the
+  menu, which axe flags as a menu with a child that is not an item. antd: its blue, green and gold from a darker step
+  of its own palette, the pale backgrounds of the tags and the hover of the primary button. shadcn:
+  \`--muted-foreground\` and \`--destructive\` one step darker, which also darkens every muted text of the panel. Where a
+  library ships a piece with an English accessible name (the close button of a dialog, the toggle of the sidebar, the
+  region of the notices), the panel gives it a Spanish name or, when \`admin/shared\` has no Spanish text for it, takes
+  the button out and leaves Cancel to close.
+- **Each panel brings its own companions, and they weigh.** The chart is \`@mui/x-charts\` in MUI, \`@mantine/charts\`
+  (recharts) in Mantine, \`@ant-design/plots\` in antd and \`recharts\` behind the \`chart\` of shadcn; @amset-ui/react draws
+  it with its own \`BarChart\` and brings no extra package. The icons are \`lucide-react\`, \`@mui/icons-material\`,
+  \`@tabler/icons-react\` and \`@ant-design/icons\`. A bigger gap between two panels can come from one of those and not
+  from the library itself: the versions table lists them all.
 - **@amset-ui/react renders the table as a \`grid\`**: it is sorted by pressing the header itself, which is what that
   ARIA pattern asks for. MUI, Mantine and shadcn put a button inside the header. Both are valid.
 - **Hydration time depends on the machine** and varies between runs: it is good for comparing the apps of one run with

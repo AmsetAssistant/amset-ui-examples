@@ -17,12 +17,19 @@ export const HERE = path.dirname(fileURLToPath(import.meta.url))
 export const LOCAL_BUILD = process.argv.includes('--local')
 /** Only exists when this folder is inside the library repository; `--local` needs it. */
 const LIBRARY_ROOT = path.resolve(HERE, '..', '..')
-/** Everything generated while measuring goes here and is deleted at the end (and it is in `.gitignore`). */
-export const WORK_DIR = path.join(HERE, '.work')
+/**
+ * Everything generated while measuring goes here and is deleted at the end (and it is in `.gitignore`).
+ * `BENCHMARK_WORK` gives it another name (`.work-mui`), so that two runs at the same time do not delete each other's
+ * folder.
+ */
+export const WORK_DIR = path.join(HERE, process.env.BENCHMARK_WORK ?? '.work')
 const LOCAL_PACKAGE = path.join(WORK_DIR, 'node_modules', '@amset-ui', 'react')
 const AMSET_NAME = '@amset-ui/react'
 
-/** shadcn components import each other through `@/components/ui/...`, as in the project its installer generates. */
+/**
+ * shadcn components import each other through `@/components/ui/...`, as in the project its installer generates.
+ * This is the project of the orders screen and of the single pieces; the admin panel has its own (see `apps.mjs`).
+ */
 export const SHADCN_APP = path.join(HERE, 'apps', 'shadcn')
 
 /** With `--local` the name points at the copy of the local build; otherwise Vite finds the package in `node_modules`. */
@@ -37,8 +44,12 @@ export const SHARED_VITE = {
   define: { 'process.env.NODE_ENV': process.env.BENCHMARK_DEBUG === '1' ? '"development"' : '"production"' },
 }
 
-/** Mantine 9.9 names that module `Button.module.css.mjs`; until then it was `Button.module.mjs`. */
-const MANTINE_CLASSES = /@mantine[\\/]core[\\/]esm[\\/]components[\\/].*[\\/](\w+)\.module(?:\.css)?\.mjs$/
+/**
+ * Mantine 9.9 names that module `Button.module.css.mjs`; until then it was `Button.module.mjs`. Almost all of them
+ * live in `esm/components/`; the one that lays out the label of a checkbox, a radio and a switch (`InlineInput`) is in
+ * `esm/utils/` and has its own sheet too.
+ */
+const MANTINE_CLASSES = /@mantine[\\/]core[\\/]esm[\\/](?:components|utils)[\\/].*[\\/](\w+)\.module(?:\.css)?\.mjs$/
 const MANTINE_SHEET = /@mantine[\\/]core[\\/]styles[\\/]([\w-]+)\.css$/
 const MANTINE_GLOBAL_SHEETS = ['baseline', 'default-css-variables', 'global']
 
