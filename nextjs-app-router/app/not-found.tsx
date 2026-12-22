@@ -1,4 +1,4 @@
-import { ButtonLink, Result } from '@amset/ui'
+import { ButtonLink, Result } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 export default function NotFound(): ReactNode {

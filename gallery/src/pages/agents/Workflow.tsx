@@ -1,4 +1,4 @@
-import { AgentWorkflowEditor, Card, useMediaQuery, useNotifications, type NodeRunState, type Workflow } from '@amset/ui'
+import { AgentWorkflowEditor, Card, useMediaQuery, useNotifications, type NodeRunState, type Workflow } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AGENT_WORKFLOW, WORKFLOW_RUN } from '../../data/agents'

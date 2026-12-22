@@ -1,5 +1,5 @@
-import { Accordion, PageHeader, Stack } from '@amset/ui'
-import { JsonLd, faqPage, jsonLdGraph } from '@amset/ui/seo'
+import { Accordion, PageHeader, Stack } from '@amset-ui/react'
+import { JsonLd, faqPage, jsonLdGraph } from '@amset-ui/react/seo'
 import type { ReactNode } from 'react'
 
 import { QUESTIONS } from '../catalog'

@@ -1,4 +1,4 @@
-import { Card, ResourceTimeline, type ResourceTimelineProps, type TimelineEvent } from '@amset/ui'
+import { Card, ResourceTimeline, type ResourceTimelineProps, type TimelineEvent } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ASSIGNMENTS, PEOPLE, TIMELINE_START } from '../../data/events'

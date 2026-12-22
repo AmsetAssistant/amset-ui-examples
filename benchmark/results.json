@@ -1,0 +1,1011 @@
+{
+  "date": "2026-12-22",
+  "amset": {
+    "version": "0.50.0",
+    "source": "npm"
+  },
+  "environment": {
+    "cpu": "Intel(R) Core(TM) i7-8750H CPU @ 2.20GHz",
+    "threads": 12,
+    "node": "22.23.2",
+    "platform": "win32",
+    "chromium": "153.0.8010.12"
+  },
+  "versions": [
+    {
+      "library": "@amset-ui/react",
+      "packages": [
+        {
+          "name": "@amset-ui/react",
+          "version": "0.50.0"
+        }
+      ]
+    },
+    {
+      "library": "react-aria-components",
+      "packages": [
+        {
+          "name": "react-aria-components",
+          "version": "1.23.0"
+        }
+      ]
+    },
+    {
+      "library": "shadcn/ui",
+      "packages": [
+        {
+          "name": "shadcn",
+          "version": "4.24.1"
+        },
+        {
+          "name": "@base-ui/react",
+          "version": "1.10.0"
+        },
+        {
+          "name": "class-variance-authority",
+          "version": "0.7.1"
+        },
+        {
+          "name": "cn",
+          "version": "0.5.2"
+        },
+        {
+          "name": "lucide-react",
+          "version": "1.94.0"
+        },
+        {
+          "name": "react-day-picker",
+          "version": "10.0.3"
+        },
+        {
+          "name": "date-fns",
+          "version": "4.4.0"
+        },
+        {
+          "name": "tailwindcss",
+          "version": "4.3.5"
+        },
+        {
+          "name": "@tailwindcss/vite",
+          "version": "4.3.5"
+        },
+        {
+          "name": "tw-animate-css",
+          "version": "1.5.0"
+        },
+        {
+          "name": "@fontsource-variable/geist",
+          "version": "5.3.1"
+        },
+        {
+          "name": "@tanstack/react-table",
+          "version": "9.3.4"
+        }
+      ]
+    },
+    {
+      "library": "HeroUI",
+      "packages": [
+        {
+          "name": "@heroui/react",
+          "version": "3.2.9"
+        }
+      ]
+    },
+    {
+      "library": "antd",
+      "packages": [
+        {
+          "name": "antd",
+          "version": "6.7.4"
+        },
+        {
+          "name": "@ant-design/cssinjs",
+          "version": "2.2.0"
+        }
+      ]
+    },
+    {
+      "library": "MUI",
+      "packages": [
+        {
+          "name": "@mui/material",
+          "version": "9.6.0"
+        },
+        {
+          "name": "@mui/x-date-pickers",
+          "version": "9.20.0"
+        },
+        {
+          "name": "@emotion/react",
+          "version": "11.14.0"
+        },
+        {
+          "name": "@emotion/styled",
+          "version": "11.14.1"
+        },
+        {
+          "name": "dayjs",
+          "version": "1.11.23"
+        }
+      ]
+    },
+    {
+      "library": "Mantine",
+      "packages": [
+        {
+          "name": "@mantine/core",
+          "version": "9.9.1"
+        },
+        {
+          "name": "@mantine/dates",
+          "version": "9.9.1"
+        },
+        {
+          "name": "@mantine/hooks",
+          "version": "9.9.1"
+        },
+        {
+          "name": "dayjs",
+          "version": "1.11.23"
+        }
+      ]
+    },
+    {
+      "library": "Shared by all",
+      "packages": [
+        {
+          "name": "react",
+          "version": "19.3.1"
+        },
+        {
+          "name": "react-dom",
+          "version": "19.3.1"
+        },
+        {
+          "name": "vite",
+          "version": "8.4.5"
+        },
+        {
+          "name": "playwright",
+          "version": "1.63.0"
+        },
+        {
+          "name": "axe-core",
+          "version": "4.14.1"
+        }
+      ]
+    }
+  ],
+  "pieces": [
+    {
+      "library": "@amset-ui/react",
+      "piece": "Button",
+      "gzipKb": 10.9,
+      "jsGzipKb": 4.3,
+      "cssGzipKb": 6.6,
+      "onLoadGzipKb": 10.9,
+      "deferred": []
+    },
+    {
+      "library": "@amset-ui/react",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 46.9,
+      "jsGzipKb": 32.7,
+      "cssGzipKb": 14.2,
+      "onLoadGzipKb": 46.9,
+      "deferred": []
+    },
+    {
+      "library": "@amset-ui/react",
+      "piece": "Table",
+      "gzipKb": 115.9,
+      "jsGzipKb": 93.9,
+      "cssGzipKb": 22,
+      "onLoadGzipKb": 84.9,
+      "deferred": [
+        {
+          "file": "action-menu-D4NH5p-k.js",
+          "gzipKb": 8
+        },
+        {
+          "file": "editable-cell-pickers-CblhvFv5.js",
+          "gzipKb": 17.2
+        },
+        {
+          "file": "export-pdf-BqC-sHFy.js",
+          "gzipKb": 3.1
+        },
+        {
+          "file": "table-menus-DYTZyoPw.js",
+          "gzipKb": 0.4
+        },
+        {
+          "file": "xlsx-write-B7_pFWit.js",
+          "gzipKb": 2.2
+        }
+      ]
+    },
+    {
+      "library": "react-aria-components",
+      "piece": "Button",
+      "gzipKb": 13.8,
+      "jsGzipKb": 13.8,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 13.8,
+      "deferred": []
+    },
+    {
+      "library": "react-aria-components",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 54.8,
+      "jsGzipKb": 54.8,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 54.8,
+      "deferred": []
+    },
+    {
+      "library": "react-aria-components",
+      "piece": "Table",
+      "gzipKb": 50.1,
+      "jsGzipKb": 50.1,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 50.1,
+      "deferred": []
+    },
+    {
+      "library": "shadcn/ui",
+      "piece": "Button",
+      "gzipKb": 16.1,
+      "jsGzipKb": 16.1,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 16.1,
+      "deferred": []
+    },
+    {
+      "library": "shadcn/ui",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 97.1,
+      "jsGzipKb": 97.1,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 97.1,
+      "deferred": []
+    },
+    {
+      "library": "shadcn/ui",
+      "piece": "Table",
+      "gzipKb": 26.5,
+      "jsGzipKb": 26.5,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 26.5,
+      "deferred": []
+    },
+    {
+      "library": "HeroUI",
+      "piece": "Button",
+      "gzipKb": 32.5,
+      "jsGzipKb": 32.5,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 32.5,
+      "deferred": []
+    },
+    {
+      "library": "HeroUI",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 93.5,
+      "jsGzipKb": 93.5,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 93.5,
+      "deferred": []
+    },
+    {
+      "library": "HeroUI",
+      "piece": "Table",
+      "gzipKb": 87.6,
+      "jsGzipKb": 87.6,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 87.6,
+      "deferred": []
+    },
+    {
+      "library": "antd",
+      "piece": "Button",
+      "gzipKb": 128.8,
+      "jsGzipKb": 128.8,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 128.8,
+      "deferred": []
+    },
+    {
+      "library": "antd",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 222.1,
+      "jsGzipKb": 222.1,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 222.1,
+      "deferred": []
+    },
+    {
+      "library": "antd",
+      "piece": "Table",
+      "gzipKb": 281.9,
+      "jsGzipKb": 281.9,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 281.9,
+      "deferred": []
+    },
+    {
+      "library": "MUI",
+      "piece": "Button",
+      "gzipKb": 39.8,
+      "jsGzipKb": 39.8,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 39.8,
+      "deferred": []
+    },
+    {
+      "library": "MUI",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 143.9,
+      "jsGzipKb": 143.9,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 143.9,
+      "deferred": []
+    },
+    {
+      "library": "MUI",
+      "piece": "Table",
+      "gzipKb": 84.5,
+      "jsGzipKb": 84.5,
+      "cssGzipKb": 0,
+      "onLoadGzipKb": 84.5,
+      "deferred": []
+    },
+    {
+      "library": "Mantine",
+      "piece": "Button",
+      "gzipKb": 23.8,
+      "jsGzipKb": 17.8,
+      "cssGzipKb": 6,
+      "onLoadGzipKb": 23.8,
+      "deferred": []
+    },
+    {
+      "library": "Mantine",
+      "piece": "Button + Select + DatePicker",
+      "gzipKb": 98,
+      "jsGzipKb": 84.1,
+      "cssGzipKb": 13.9,
+      "onLoadGzipKb": 98,
+      "deferred": []
+    },
+    {
+      "library": "Mantine",
+      "piece": "Table",
+      "gzipKb": 32.3,
+      "jsGzipKb": 25.7,
+      "cssGzipKb": 6.6,
+      "onLoadGzipKb": 32.3,
+      "deferred": []
+    }
+  ],
+  "apps": {
+    "runs": 15,
+    "cpuSlowdown": 4,
+    "chromium": "153.0.8010.12",
+    "results": [
+      {
+        "id": "react",
+        "name": "React, no library",
+        "baseline": true,
+        "hydrationMs": 234.29999995231628,
+        "hydrationRangeMs": [
+          16.700000047683716,
+          294.89999997615814
+        ],
+        "interactiveMs": 775.2999999523163,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 477,
+            "gzip": 314
+          },
+          "js": {
+            "raw": 219612,
+            "gzip": 67957
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 477,
+            "gzip": 314
+          },
+          "js": {
+            "raw": 219612,
+            "gzip": 67957
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "amset",
+        "name": "@amset-ui/react",
+        "baseline": false,
+        "hydrationMs": 628.4000000953674,
+        "hydrationRangeMs": [
+          399,
+          900.2000000476837
+        ],
+        "interactiveMs": 1659.5,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 14791,
+            "gzip": 2623
+          },
+          "js": {
+            "raw": 475572,
+            "gzip": 147059
+          },
+          "css": {
+            "raw": 161260,
+            "gzip": 23931
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 14791,
+            "gzip": 2623
+          },
+          "js": {
+            "raw": 475572,
+            "gzip": 147059
+          },
+          "css": {
+            "raw": 161260,
+            "gzip": 23931
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "Submitting empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Cancelling the deletion deletes nothing",
+              "ok": true
+            },
+            {
+              "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "shadcn",
+        "name": "shadcn/ui",
+        "baseline": false,
+        "hydrationMs": 769.6999999284744,
+        "hydrationRangeMs": [
+          616.7999999523163,
+          874.7999999523163
+        ],
+        "interactiveMs": 1823.6000000238419,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 30171,
+            "gzip": 3125
+          },
+          "js": {
+            "raw": 510676,
+            "gzip": 164469
+          },
+          "css": {
+            "raw": 52195,
+            "gzip": 9730
+          },
+          "font": {
+            "raw": 29400,
+            "gzip": 29428
+          },
+          "files": 4
+        },
+        "afterUse": {
+          "html": {
+            "raw": 30171,
+            "gzip": 3125
+          },
+          "js": {
+            "raw": 510676,
+            "gzip": 164469
+          },
+          "css": {
+            "raw": 52195,
+            "gzip": 9730
+          },
+          "font": {
+            "raw": 29400,
+            "gzip": 29428
+          },
+          "files": 4
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "Submitting empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Cancelling the deletion deletes nothing",
+              "ok": true
+            },
+            {
+              "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "mui",
+        "name": "MUI",
+        "baseline": false,
+        "hydrationMs": 985.7999999523163,
+        "hydrationRangeMs": [
+          879.7000000476837,
+          1121.1000000238419
+        ],
+        "interactiveMs": 2448.100000023842,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 89382,
+            "gzip": 8792
+          },
+          "js": {
+            "raw": 666415,
+            "gzip": 204964
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 89382,
+            "gzip": 8792
+          },
+          "js": {
+            "raw": 666415,
+            "gzip": 204964
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "Submitting empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Cancelling the deletion deletes nothing",
+              "ok": true
+            },
+            {
+              "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "mantine",
+        "name": "Mantine",
+        "baseline": false,
+        "hydrationMs": 813.1999999284744,
+        "hydrationRangeMs": [
+          678.3000000715256,
+          1121.8000000715256
+        ],
+        "interactiveMs": 1900.5999999046326,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 24760,
+            "gzip": 4046
+          },
+          "js": {
+            "raw": 510333,
+            "gzip": 156577
+          },
+          "css": {
+            "raw": 108706,
+            "gzip": 15874
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 24760,
+            "gzip": 4046
+          },
+          "js": {
+            "raw": 510333,
+            "gzip": 156577
+          },
+          "css": {
+            "raw": 108706,
+            "gzip": 15874
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "Submitting empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Cancelling the deletion deletes nothing",
+              "ok": true
+            },
+            {
+              "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      },
+      {
+        "id": "antd",
+        "name": "antd",
+        "baseline": false,
+        "hydrationMs": 2738.6999999284744,
+        "hydrationRangeMs": [
+          1810.3999999761581,
+          3274.899999976158
+        ],
+        "interactiveMs": 4394.5,
+        "hydrationErrors": [],
+        "onLoad": {
+          "html": {
+            "raw": 460969,
+            "gzip": 44880
+          },
+          "js": {
+            "raw": 1069434,
+            "gzip": 336290
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "afterUse": {
+          "html": {
+            "raw": 460969,
+            "gzip": 44880
+          },
+          "js": {
+            "raw": 1069434,
+            "gzip": 336290
+          },
+          "css": {
+            "raw": 410,
+            "gzip": 245
+          },
+          "font": {
+            "raw": 0,
+            "gzip": 0
+          },
+          "files": 3
+        },
+        "behaviour": {
+          "steps": [
+            {
+              "name": "Submitting empty flags the errors",
+              "ok": true
+            },
+            {
+              "name": "A valid order enters the table",
+              "ok": true
+            },
+            {
+              "name": "Sorting by amount, ascending and descending",
+              "ok": true
+            },
+            {
+              "name": "Going to the next page",
+              "ok": true
+            },
+            {
+              "name": "Cancelling the deletion deletes nothing",
+              "ok": true
+            },
+            {
+              "name": "Confirming the deletion deletes",
+              "ok": true
+            }
+          ],
+          "axe": []
+        },
+        "consoleErrors": []
+      }
+    ]
+  },
+  "install": {
+    "platform": "win32",
+    "npm": "10.9.8",
+    "base": {
+      "count": 3,
+      "bytes": 8330082
+    },
+    "results": [
+      {
+        "library": "@amset-ui/react",
+        "packages": [
+          "@amset-ui/react 0.50.0"
+        ],
+        "count": 1,
+        "bytes": 73351925,
+        "reactPeer": "^18.3.0 || ^19.0.0",
+        "breakdown": [
+          {
+            "kind": ".js.map",
+            "bytes": 20888673
+          },
+          {
+            "kind": ".js",
+            "bytes": 17324563
+          },
+          {
+            "kind": ".json",
+            "bytes": 12024463
+          },
+          {
+            "kind": ".tsx",
+            "bytes": 5715239
+          },
+          {
+            "kind": ".ts",
+            "bytes": 5268761
+          },
+          {
+            "kind": ".d.ts",
+            "bytes": 3885090
+          },
+          {
+            "kind": ".css",
+            "bytes": 2920667
+          },
+          {
+            "kind": ".txt",
+            "bytes": 1818568
+          },
+          {
+            "kind": ".map",
+            "bytes": 1469332
+          },
+          {
+            "kind": ".cjs",
+            "bytes": 1191897
+          },
+          {
+            "kind": ".md",
+            "bytes": 498355
+          },
+          {
+            "kind": ".mjs",
+            "bytes": 319240
+          },
+          {
+            "kind": ".mts",
+            "bytes": 22709
+          },
+          {
+            "kind": "",
+            "bytes": 1205
+          },
+          {
+            "kind": ".html",
+            "bytes": 782
+          }
+        ]
+      },
+      {
+        "library": "react-aria-components",
+        "packages": [
+          "react-aria-components 1.23.0"
+        ],
+        "count": 13,
+        "bytes": 31264267,
+        "reactPeer": "^16.8.0 || ^17.0.0-rc.1 || ^18.0.0 || ^19.0.0-rc.1"
+      },
+      {
+        "library": "shadcn/ui",
+        "packages": [
+          "@base-ui/react 1.10.0",
+          "@fontsource-variable/geist 5.3.1",
+          "@tailwindcss/vite 4.3.5",
+          "class-variance-authority 0.7.1",
+          "cn 0.5.2",
+          "date-fns 4.4.0",
+          "lucide-react 1.94.0",
+          "react-day-picker 10.0.3",
+          "shadcn 4.24.1",
+          "tailwindcss 4.3.5",
+          "tw-animate-css 1.5.0"
+        ],
+        "count": 272,
+        "bytes": 176319073,
+        "reactPeer": "^17 || ^18 || ^19",
+        "without": {
+          "name": "shadcn",
+          "count": 56,
+          "bytes": 118770269
+        }
+      },
+      {
+        "library": "HeroUI",
+        "packages": [
+          "@heroui/react 3.2.9"
+        ],
+        "count": 19,
+        "bytes": 36700856,
+        "reactPeer": ">=19.0.0"
+      },
+      {
+        "library": "antd",
+        "packages": [
+          "antd 6.7.4"
+        ],
+        "count": 70,
+        "bytes": 77414903,
+        "reactPeer": ">=18.0.0"
+      },
+      {
+        "library": "MUI",
+        "packages": [
+          "@mui/material 9.6.0",
+          "@emotion/react 11.14.0",
+          "@emotion/styled 11.14.1",
+          "@mui/x-date-pickers 9.20.0",
+          "dayjs 1.11.23"
+        ],
+        "count": 88,
+        "bytes": 31510767,
+        "reactPeer": "^17.0.0 || ^18.0.0 || ^19.0.0"
+      },
+      {
+        "library": "Mantine",
+        "packages": [
+          "@mantine/core 9.9.1",
+          "@mantine/hooks 9.9.1",
+          "@mantine/dates 9.9.1",
+          "dayjs 1.11.23"
+        ],
+        "count": 22,
+        "bytes": 18192310,
+        "reactPeer": "^19.2.0"
+      }
+    ]
+  }
+}

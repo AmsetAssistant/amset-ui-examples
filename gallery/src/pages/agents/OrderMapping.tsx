@@ -1,4 +1,4 @@
-import { Card, DataMappingEditor, Stack, Text, unmappedRequired, type DataMapping } from '@amset/ui'
+import { Card, DataMappingEditor, Stack, Text, unmappedRequired, type DataMapping } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { EXPORT_COLUMNS, INITIAL_MAPPING, REPORT_FIELDS } from '../../data/agents'

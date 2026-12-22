@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, MonthAgenda, PageHeader, Stack, type AgendaEvent, type SelectedSlot } from '@amset/ui'
+import { Card, Grid, GridItem, MonthAgenda, PageHeader, Stack, type AgendaEvent, type SelectedSlot } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AGENDA_EVENTS, DEMO_DAYS_AVAILABLE } from '../data/events'

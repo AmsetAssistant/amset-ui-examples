@@ -1,4 +1,4 @@
-import type { ChatStarter, ModelProvider, Source, SuggestionGroup, UsageRecord } from '@amset/ui'
+import type { ChatStarter, ModelProvider, Source, SuggestionGroup, UsageRecord } from '@amset-ui/react'
 
 /** The usage history ends on this day, so the dashboard looks the same on every screenshot. */
 export const CHAT_TODAY = '2026-12-15'

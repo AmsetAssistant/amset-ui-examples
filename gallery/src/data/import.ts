@@ -1,4 +1,4 @@
-import type { ImportField, ImportValue } from '@amset/ui'
+import type { ImportField, ImportValue } from '@amset-ui/react'
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 

@@ -11,7 +11,7 @@ import {
   TopBar,
   UsersIcon,
   type NavSection,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { usePathname } from 'next/navigation'
 import type { ReactNode } from 'react'
 
@@ -58,7 +58,7 @@ export function AppFrame({ children }: Props): ReactNode {
   return (
     <AppShell
       mainId={MAIN_ID}
-      header={<TopBar brand="@amset/ui example" skipTo={MAIN_ID} actions={<ThemeButton />} />}
+      header={<TopBar brand="@amset-ui/react example" skipTo={MAIN_ID} actions={<ThemeButton />} />}
       sider={<SideNav label="Main menu" sections={SECTIONS} active={activeRoute(pathname)} />}
     >
       {children}

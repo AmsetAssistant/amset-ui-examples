@@ -1,4 +1,4 @@
-import { Card, Stack, Tag, Text, type AgendaEvent } from '@amset/ui'
+import { Card, Stack, Tag, Text, type AgendaEvent } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { shortDate, TODAY } from '../../data/today'

@@ -12,7 +12,7 @@ import {
   TextField,
   useNotifications,
   type AutosaveStatus,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
 import { INITIAL_PROFILE, JOB_TITLES, TIME_ZONES, type Profile } from '../../data/settings'

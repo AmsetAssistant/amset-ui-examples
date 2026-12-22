@@ -1,4 +1,4 @@
-import { Card, Grid, Marquee, QRCode, Stack, Text, Thumbnail, Watermark } from '@amset/ui'
+import { Card, Grid, Marquee, QRCode, Stack, Text, Thumbnail, Watermark } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { HERO_RETOUCHED, LOOKBOOK_URL, PRESS } from '../../data/media'

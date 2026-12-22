@@ -1,4 +1,4 @@
-import { PageHeader, Stack, Tabs } from '@amset/ui'
+import { PageHeader, Stack, Tabs } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { OnboardingWizard } from './forms/OnboardingWizard'

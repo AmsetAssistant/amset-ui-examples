@@ -1,4 +1,4 @@
-import { Card, DiffViewer, Grid, GridItem, History, SegmentedGroup, Stack, useMediaQuery, type DiffLayout } from '@amset/ui'
+import { Card, DiffViewer, Grid, GridItem, History, SegmentedGroup, Stack, useMediaQuery, type DiffLayout } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { DEPLOYS, DIFF_AFTER, DIFF_BEFORE, DIFF_FILE, RELEASE } from '../../data/developer'

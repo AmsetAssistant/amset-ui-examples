@@ -1,4 +1,4 @@
-import { Card, PivotTable, type PivotField, type PivotLayout } from '@amset/ui'
+import { Card, PivotTable, type PivotField, type PivotLayout } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { SALES, type SaleRow } from '../../data/analytics'

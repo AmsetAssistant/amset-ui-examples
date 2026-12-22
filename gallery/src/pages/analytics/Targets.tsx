@@ -1,4 +1,4 @@
-import { Card, Gauge, Grid, GridItem, RadialBarChart, RingProgress, Stack, Text, Tracker } from '@amset/ui'
+import { Card, Gauge, Grid, GridItem, RadialBarChart, RingProgress, Stack, Text, Tracker } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { BUDGET, BUDGET_TOTAL, DAILY_TARGET, PERIOD_TOTALS, QUARTER_TARGET, TEAM_GOALS } from '../../data/analytics'

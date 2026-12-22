@@ -1,4 +1,4 @@
-import { Button, CookieBanner, CookieIcon, Stack, Text, useNotifications, type CookieDecision } from '@amset/ui'
+import { Button, CookieBanner, CookieIcon, Stack, Text, useNotifications, type CookieDecision } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { COOKIE_CATEGORIES } from '../../data/article'

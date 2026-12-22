@@ -1,4 +1,4 @@
-import { calculateInvoice, type Tone } from '@amset/ui'
+import { calculateInvoice, type Tone } from '@amset-ui/react'
 
 import type { Invoice, InvoiceStatus } from '../../data/invoices'
 

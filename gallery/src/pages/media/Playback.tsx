@@ -1,4 +1,4 @@
-import { AudioPlayer, Card, FileList, Grid, Stack, VideoPlayer, useNotifications, type FileListItem } from '@amset/ui'
+import { AudioPlayer, Card, FileList, Grid, Stack, VideoPlayer, useNotifications, type FileListItem } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { BRAND_KIT, HERO, JINGLE, JINGLE_SECONDS, TEASER_CHAPTERS, TEASER_SECONDS, TEASER_VIDEO } from '../../data/media'

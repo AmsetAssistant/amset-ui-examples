@@ -1,5 +1,5 @@
-import { Breadcrumbs, FormattedDate, PageHeader, Prose, Stack, Text } from '@amset/ui'
-import { JsonLd, article, breadcrumbList, jsonLdGraph } from '@amset/ui/seo'
+import { Breadcrumbs, FormattedDate, PageHeader, Prose, Stack, Text } from '@amset-ui/react'
+import { JsonLd, article, breadcrumbList, jsonLdGraph } from '@amset-ui/react/seo'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'

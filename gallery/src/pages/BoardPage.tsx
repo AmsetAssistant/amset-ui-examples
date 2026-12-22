@@ -1,4 +1,4 @@
-import { AvatarGroup, Board, Button, PageHeader, PlusIcon, Stack, Text, type BoardColumn, type BoardMove, type BoardMoveCheck } from '@amset/ui'
+import { AvatarGroup, Board, Button, PageHeader, PlusIcon, Stack, Text, type BoardColumn, type BoardMove, type BoardMoveCheck } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { SPRINT, TASKS, TEAM, type Task } from '../data/tasks'

@@ -15,7 +15,7 @@ import {
   useNotifications,
   type AppliedCoupon,
   type CouponResult,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { VALID_COUPONS } from '../../data/forms'

@@ -6,7 +6,7 @@ export default defineConfig({
   test: {
     environment: 'jsdom',
     setupFiles: ['./src/test-setup.ts'],
-    // @amset/ui imports its own CSS: let Vite process the package instead of handing it to Node.
-    server: { deps: { inline: ['@amset/ui'] } },
+    // @amset-ui/react imports its own CSS: let Vite process the package instead of handing it to Node.
+    server: { deps: { inline: ['@amset-ui/react'] } },
   },
 })

@@ -1,4 +1,4 @@
-import { DashboardBuilder, ExportButton, PageHeader, Stack, type DashboardWidget } from '@amset/ui'
+import { DashboardBuilder, ExportButton, PageHeader, Stack, type DashboardWidget } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { INITIAL_WIDGETS, WIDGET_KINDS } from '../data/dashboard'

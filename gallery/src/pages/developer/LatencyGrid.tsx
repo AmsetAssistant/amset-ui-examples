@@ -1,4 +1,4 @@
-import { Card, Text, VirtualGrid, useNotifications, type GridCell } from '@amset/ui'
+import { Card, Text, VirtualGrid, useNotifications, type GridCell } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { LATENCY_ENDPOINTS, LATENCY_HOURS, latencyAt, SLOW_MS } from '../../data/developer'

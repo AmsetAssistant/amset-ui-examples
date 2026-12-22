@@ -1,4 +1,4 @@
-import type { PlanFeature, PricingInterval, PricingPlan } from '@amset/ui'
+import type { PlanFeature, PricingInterval, PricingPlan } from '@amset-ui/react'
 
 /** Length of the one-time code "sent" by email in the recovery flow. */
 export const CODE_LENGTH = 6

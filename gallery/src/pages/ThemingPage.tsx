@@ -23,7 +23,7 @@ import {
   ThemeButton,
   ThemeScope,
   type Theme,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { DEFAULT_PREFERENCES, updatePreferences, usePreferences, type GalleryLocale, type Preferences } from '../preferences'
 
 const LOCALES: readonly GalleryLocale[] = ['en-US', 'es-ES', 'fr-FR', 'de-DE']

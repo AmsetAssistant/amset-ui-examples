@@ -1,4 +1,4 @@
-import { FieldError, FieldHint, FieldInput, FieldLabel, FieldRoot, fieldClasses } from '@amset/ui'
+import { FieldError, FieldHint, FieldInput, FieldLabel, FieldRoot, fieldClasses } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 interface UsernameFieldProps {

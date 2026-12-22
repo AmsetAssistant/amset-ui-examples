@@ -9,7 +9,7 @@ import {
   UserIcon,
   UsersIcon,
   type NavSection,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { Suspense, useEffect, type ReactNode } from 'react'
 
 import { AccountButton } from './AccountButton'
@@ -43,7 +43,7 @@ export function App(): ReactNode {
     <RouterProvider navigate={navigate} prefetch={prefetchRoute}>
       <AppShell
         mainId={MAIN_ID}
-        header={<TopBar brand="@amset/ui example" skipTo={MAIN_ID} actions={<><AccountButton /><ThemeButton /></>} />}
+        header={<TopBar brand="@amset-ui/react example" skipTo={MAIN_ID} actions={<><AccountButton /><ThemeButton /></>} />}
         sider={<SideNav label="Main menu" sections={SECTIONS} active={pathname} />}
       >
         <PageErrorBoundary key={pathname}>

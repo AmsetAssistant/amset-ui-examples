@@ -1,4 +1,4 @@
-import { Button, Spinner, Stack, ToneIcon } from '@amset/ui'
+import { Button, Spinner, Stack, ToneIcon } from '@amset-ui/react'
 import { useEffect, useState, type ReactNode } from 'react'
 
 const SAVE_DELAY_MS = 1200

@@ -1,4 +1,4 @@
-import type { ActivityEvent, DashboardWidget, DonutSlice, DataBar, WidgetKind } from '@amset/ui'
+import type { ActivityEvent, DashboardWidget, DonutSlice, DataBar, WidgetKind } from '@amset-ui/react'
 
 export const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'] as const
 

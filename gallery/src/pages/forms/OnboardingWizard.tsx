@@ -13,7 +13,7 @@ import {
   Wizard,
   type Signature,
   type WizardStep,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { SubmittedResult } from './SubmittedResult'

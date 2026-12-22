@@ -1,4 +1,4 @@
-import { Blockquote, Card, DataList, Flag, Grid, Highlight, Kbd, KeyCombo, Link, Mark, Spoiler, Stack, Text, Title, type DataListItem } from '@amset/ui'
+import { Blockquote, Card, DataList, Flag, Grid, Highlight, Kbd, KeyCombo, Link, Mark, Spoiler, Stack, Text, Title, type DataListItem } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { GLOSSARY_TERMS, OFFICES, SHORTCUTS } from '../../data/article'

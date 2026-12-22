@@ -2,7 +2,7 @@ import {
   Button, CommandIcon, CommandPalette, CompassIcon, FilePlusIcon, PrinterIcon, ZapIcon, Container, DataList, Dialog, DialogBody, DialogFooter, DialogHeader, EyeOffIcon, FloatingButton,
   FloatingGroup, FloatingWindow, InfoIcon, OverlayCloseButton, PencilIcon, SearchIcon, SpeedDial, Text, TextField, Tour, useNotifications,
   type CommandGroup, type DataListItem, type SpeedDialAction, type TourStep,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { WORKSPACE_FILE_DETAILS } from '../../data/workspace'

@@ -7,7 +7,7 @@ import {
   type Crumb,
   type FileEntry,
   type TreeNode,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { INITIAL_FILES, ROOT_FOLDER, ROOT_LABEL, type StoredFile } from '../data/files'
 
 const MAX_UPLOAD_BYTES = 50 * 1024 * 1024

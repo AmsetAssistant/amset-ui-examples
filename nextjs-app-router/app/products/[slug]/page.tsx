@@ -1,5 +1,5 @@
-import { Amount, Breadcrumbs, Button, Card, Grid, PageHeader, Rating, Stack, Tag, Text, Thumbnail } from '@amset/ui'
-import { JsonLd, breadcrumbList, jsonLdGraph, product } from '@amset/ui/seo'
+import { Amount, Breadcrumbs, Button, Card, Grid, PageHeader, Rating, Stack, Tag, Text, Thumbnail } from '@amset-ui/react'
+import { JsonLd, breadcrumbList, jsonLdGraph, product } from '@amset-ui/react/seo'
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import type { ReactNode } from 'react'

@@ -2,7 +2,7 @@ import { useSyncExternalStore } from 'react'
 
 /*
  * The smallest router that does the job: the browser address as state. Pages are
- * loaded separately (see routes.ts) and the links in @amset/ui navigate with
+ * loaded separately (see routes.ts) and the links in @amset-ui/react navigate with
  * `navigate` thanks to the RouterProvider in App.tsx. If the app grows into nested
  * routes or data loaders, swap it for React Router or TanStack Router: the rest of
  * the app only knows `navigate` and `usePathname`.

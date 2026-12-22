@@ -1,4 +1,4 @@
-import { Button, CodeField, PasswordField, Result, Stack, Text, TextButton, TextField, useNotifications } from '@amset/ui'
+import { Button, CodeField, PasswordField, Result, Stack, Text, TextButton, TextField, useNotifications } from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 import { CODE_LENGTH, SAMPLE_EMAIL } from '../../data/auth'

@@ -1,4 +1,4 @@
-import { AuditLogViewer, Card, useNotifications, type AuditEntry } from '@amset/ui'
+import { AuditLogViewer, Card, useNotifications, type AuditEntry } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AUDIT_LOG } from '../../data/developer'

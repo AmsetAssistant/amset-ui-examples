@@ -1,4 +1,4 @@
-import { Attachment, Avatar, BotIcon, ChatMessage, ChatWelcome, Stack, TextShimmer, type ChatMessageRatingValue } from '@amset/ui'
+import { Attachment, Avatar, BotIcon, ChatMessage, ChatWelcome, Stack, TextShimmer, type ChatMessageRatingValue } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ASSISTANT_NAME, STARTERS } from '../../data/chat'

@@ -1,4 +1,4 @@
-import { Alert, Button, Card, Stack, useNotifications } from '@amset/ui'
+import { Alert, Button, Card, Stack, useNotifications } from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 import { FormWithResult } from './FormWithResult'

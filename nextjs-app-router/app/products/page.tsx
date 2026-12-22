@@ -1,5 +1,5 @@
-import { Breadcrumbs, Grid, PageHeader, ProductCard, Stack } from '@amset/ui'
-import { JsonLd, breadcrumbList, jsonLdGraph, webPage } from '@amset/ui/seo'
+import { Breadcrumbs, Grid, PageHeader, ProductCard, Stack } from '@amset-ui/react'
+import { JsonLd, breadcrumbList, jsonLdGraph, webPage } from '@amset-ui/react/seo'
 import type { ReactNode } from 'react'
 
 import { CURRENCY, allProducts, productPath, productPhoto } from '../catalog'

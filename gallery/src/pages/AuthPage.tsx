@@ -1,4 +1,4 @@
-import { Card, PageHeader, SegmentedGroup, Stack } from '@amset/ui'
+import { Card, PageHeader, SegmentedGroup, Stack } from '@amset-ui/react'
 import { useState, type CSSProperties, type ReactNode } from 'react'
 
 import { RecoveryFlow } from './auth/RecoveryFlow'

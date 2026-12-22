@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, Stat, type Tone } from '@amset/ui'
+import { Card, Grid, GridItem, Stat, type Tone } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { STAGES, type Stage, type Task } from '../../data/tasks'

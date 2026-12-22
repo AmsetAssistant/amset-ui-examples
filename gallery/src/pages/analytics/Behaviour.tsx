@@ -1,4 +1,4 @@
-import { ActivityMap, Card, Grid, HeatmapChart, Stack, Text, type HeatmapCell } from '@amset/ui'
+import { ActivityMap, Card, Grid, HeatmapChart, Stack, Text, type HeatmapCell } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { DAILY_ORDERS, DAYS_OF_WEEK, HOURS, ORDERS_BY_HOUR, YEAR_END, YEAR_START } from '../../data/analytics'

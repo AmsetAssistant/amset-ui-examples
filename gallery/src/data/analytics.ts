@@ -11,7 +11,7 @@ import type {
   TrackerItem,
   TreemapItem,
   WaffleItem,
-} from '@amset/ui'
+} from '@amset-ui/react'
 
 import { dayFromToday } from './today'
 

@@ -1,4 +1,4 @@
-import type { ApprovalStep, Workflow, WorkflowNodeType } from '@amset/ui'
+import type { ApprovalStep, Workflow, WorkflowNodeType } from '@amset-ui/react'
 
 /** The building blocks a user can drop on the canvas, with their inputs and outputs. */
 export const NODE_TYPES: readonly WorkflowNodeType[] = [

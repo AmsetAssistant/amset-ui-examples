@@ -1,4 +1,4 @@
-import { Button, Card, CurrentStep, OnboardingList, Stack, Text, useNotifications, type OnboardingStep } from '@amset/ui'
+import { Button, Card, CurrentStep, OnboardingList, Stack, Text, useNotifications, type OnboardingStep } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { NEW_HIRE_STEPS, RELEASE_STEPS } from '../../data/planner'

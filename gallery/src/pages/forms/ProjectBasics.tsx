@@ -12,7 +12,7 @@ import {
   TagsInput,
   Text,
   TreeSelect,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CLIENTS, DEPARTMENTS, OFFICES, TAG_SUGGESTIONS, TEAMMATES } from '../../data/forms'

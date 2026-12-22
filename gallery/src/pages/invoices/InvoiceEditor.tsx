@@ -1,4 +1,4 @@
-import { Button, Card, DocumentField, Grid, InvoiceLinesEditor, SendIcon, Stack, Tag, TextField, type InvoiceLine } from '@amset/ui'
+import { Button, Card, DocumentField, Grid, InvoiceLinesEditor, SendIcon, Stack, Tag, TextField, type InvoiceLine } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import type { Invoice } from '../../data/invoices'

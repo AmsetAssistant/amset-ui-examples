@@ -13,7 +13,7 @@ import {
   type ImportRecord,
   type ImportValue,
   type TableColumn,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { CONTACT_FIELDS, SAMPLE_CSV, SAMPLE_FILE_NAME } from '../data/import'
 
 const BATCH_SIZE = 3

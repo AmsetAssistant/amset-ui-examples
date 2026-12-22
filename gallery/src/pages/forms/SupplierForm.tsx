@@ -21,7 +21,7 @@ import {
   VatRateSelect,
   vatShapeProblem,
   type TaxId,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 import { FormWithResult } from './FormWithResult'

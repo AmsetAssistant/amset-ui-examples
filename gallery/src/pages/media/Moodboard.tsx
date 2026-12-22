@@ -1,4 +1,4 @@
-import { Card, Masonry, Thumbnail } from '@amset/ui'
+import { Card, Masonry, Thumbnail } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { MOODBOARD, type MoodboardImage } from '../../data/media'

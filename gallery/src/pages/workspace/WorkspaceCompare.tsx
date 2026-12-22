@@ -1,4 +1,4 @@
-import { Card, ResizablePanels, Stack, Text, useNotifications, type ResizablePanel } from '@amset/ui'
+import { Card, ResizablePanels, Stack, Text, useNotifications, type ResizablePanel } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 const VERSION_13 = 'Northwind closed Q4 with revenue of €4.1M, 17% above Q4 2025. Growth came mostly from Iberia.'

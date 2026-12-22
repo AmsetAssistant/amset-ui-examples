@@ -13,7 +13,7 @@ import {
   Text,
   TimeClock,
   useNotifications,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ON_SHIFT } from '../../data/planner'

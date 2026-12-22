@@ -1,4 +1,4 @@
-import { Card, EmptyState, JsonViewer } from '@amset/ui'
+import { Card, EmptyState, JsonViewer } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 interface SubmittedResultProps {

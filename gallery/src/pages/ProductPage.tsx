@@ -1,4 +1,4 @@
-import { Card, Gallery, Grid, GridItem, PageHeader, Stack, Title, type Selection } from '@amset/ui'
+import { Card, Gallery, Grid, GridItem, PageHeader, Stack, Title, type Selection } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { PRODUCT, photosOf } from '../data/products'

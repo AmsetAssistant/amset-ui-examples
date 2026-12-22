@@ -1,4 +1,4 @@
-import { AutosaveIndicator, Card, CheckboxGroup, Separator, Stack, Switch, useAutosave } from '@amset/ui'
+import { AutosaveIndicator, Card, CheckboxGroup, Separator, Stack, Switch, useAutosave } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { CHANNELS, TOPICS } from '../../data/settings'

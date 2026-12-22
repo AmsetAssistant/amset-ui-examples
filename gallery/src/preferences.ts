@@ -1,4 +1,4 @@
-import { type Density, type Radius } from '@amset/ui'
+import { type Density, type Radius } from '@amset-ui/react'
 import { useSyncExternalStore } from 'react'
 
 /*

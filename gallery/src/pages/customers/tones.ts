@@ -1,4 +1,4 @@
-import type { Tone } from '@amset/ui'
+import type { Tone } from '@amset-ui/react'
 
 import type { CustomerStatus, Plan } from '../../data/customers'
 

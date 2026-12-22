@@ -1,4 +1,4 @@
-import { Card, SegmentedGroup, Stack, Text, useMediaQuery, VirtualList, type VirtualRow } from '@amset/ui'
+import { Card, SegmentedGroup, Stack, Text, useMediaQuery, VirtualList, type VirtualRow } from '@amset-ui/react'
 import { useMemo, useState, type ReactNode } from 'react'
 
 import { REQUEST_LOG } from '../../data/developer'

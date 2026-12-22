@@ -1,4 +1,4 @@
-import { Card, Grid, StackTrace, TestResults, useNotifications, type StackFrame } from '@amset/ui'
+import { Card, Grid, StackTrace, TestResults, useNotifications, type StackFrame } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { ERROR_STACK, ERROR_TITLE, RELEASE, TEST_RUN } from '../../data/developer'

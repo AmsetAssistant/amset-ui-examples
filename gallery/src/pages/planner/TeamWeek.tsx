@@ -1,4 +1,4 @@
-import { Card, useNotifications, WeekAgenda, type AgendaChange, type WeekAgendaEvent } from '@amset/ui'
+import { Card, useNotifications, WeekAgenda, type AgendaChange, type WeekAgendaEvent } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { WEEK_EVENTS } from '../../data/planner'

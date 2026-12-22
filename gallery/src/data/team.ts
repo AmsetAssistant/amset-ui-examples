@@ -1,4 +1,4 @@
-import type { AvatarStatus } from '@amset/ui'
+import type { AvatarStatus } from '@amset-ui/react'
 
 export const ROLES = [
   { key: 'owner', label: 'Owner', description: 'Billing, security and everything else' },

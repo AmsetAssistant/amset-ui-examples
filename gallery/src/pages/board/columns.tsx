@@ -1,4 +1,4 @@
-import { Avatar, Stack, Tag, type BoardCard, type BoardColumn, type Tone } from '@amset/ui'
+import { Avatar, Stack, Tag, type BoardCard, type BoardColumn, type Tone } from '@amset-ui/react'
 
 import { STAGES, type Stage, type Task, type TaskLabel } from '../../data/tasks'
 import { TODAY } from '../../data/today'

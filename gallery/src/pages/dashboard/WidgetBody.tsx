@@ -1,4 +1,4 @@
-import { ActivityLog, AreaChart, BarChart, ComboChart, DonutChart, Stack, type DashboardWidget } from '@amset/ui'
+import { ActivityLog, AreaChart, BarChart, ComboChart, DonutChart, Stack, type DashboardWidget } from '@amset-ui/react'
 import type { CSSProperties, ReactNode } from 'react'
 
 import { ACTIVITY, CHANNELS, MARGIN, MONTHS, REVENUE, SIGNUPS, TOP_PRODUCTS } from '../../data/dashboard'

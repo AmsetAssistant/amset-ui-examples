@@ -1,4 +1,4 @@
-import { DockLayout, createDockLayout, useNotifications, type DockPanel } from '@amset/ui'
+import { DockLayout, createDockLayout, useNotifications, type DockPanel } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { WorkspaceEditor } from './WorkspaceEditor'

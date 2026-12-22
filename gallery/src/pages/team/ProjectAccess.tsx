@@ -1,4 +1,4 @@
-import { AvatarGroup, Card, PeoplePicker, Stack, type Person } from '@amset/ui'
+import { AvatarGroup, Card, PeoplePicker, Stack, type Person } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MEMBERS, PROJECT } from '../../data/team'

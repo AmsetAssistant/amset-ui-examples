@@ -1,4 +1,4 @@
-import { Button, Result, Stack, Steps } from '@amset/ui'
+import { Button, Result, Stack, Steps } from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 import { PLANS } from '../../data/auth'

@@ -11,7 +11,7 @@ import type {
   TargetField,
   ThreadSummary,
   Workflow,
-} from '@amset/ui'
+} from '@amset-ui/react'
 
 import { dateFromToday, euros } from './today'
 

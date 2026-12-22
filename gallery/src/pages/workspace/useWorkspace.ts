@@ -1,4 +1,4 @@
-import { createCommandPaletteStore, useNotifications, type CommandPaletteStore } from '@amset/ui'
+import { createCommandPaletteStore, useNotifications, type CommandPaletteStore } from '@amset-ui/react'
 import { useState } from 'react'
 
 import { DEFAULT_FILE } from '../../data/workspace'

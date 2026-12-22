@@ -1,4 +1,4 @@
-import type { CenterNotification, Comment, Message } from '@amset/ui'
+import type { CenterNotification, Comment, Message } from '@amset-ui/react'
 
 /**
  * A date `daysAgo` days before today, at `time` (HH:MM). Relative to the real today, because

@@ -1,4 +1,4 @@
-import { AspectRatio, Card, Grid, ImageCompare, ImageCropper, Stack, Text, Thumbnail, type CroppedImage } from '@amset/ui'
+import { AspectRatio, Card, Grid, ImageCompare, ImageCropper, Stack, Text, Thumbnail, type CroppedImage } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { HERO, HERO_RETOUCHED, SOCIAL_ASPECTS, STORE_FRONT } from '../../data/media'

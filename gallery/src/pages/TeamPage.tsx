@@ -1,4 +1,4 @@
-import { AvatarGroup, Card, Grid, GridItem, OrganizationTree, PageHeader, Stack, Text, useMediaQuery } from '@amset/ui'
+import { AvatarGroup, Card, Grid, GridItem, OrganizationTree, PageHeader, Stack, Text, useMediaQuery } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MEMBERS, type Member, type Role } from '../data/team'

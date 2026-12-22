@@ -1,4 +1,4 @@
-import { ArtifactFrame, Card } from '@amset/ui'
+import { ArtifactFrame, Card } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { REPORT_HTML } from '../../data/agents'

@@ -1,4 +1,4 @@
-import { Card, Copyable, JsonViewer, Stack, Text, useNotifications } from '@amset/ui'
+import { Card, Copyable, JsonViewer, Stack, Text, useNotifications } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { API_REQUEST, API_RESPONSE } from '../../data/developer'

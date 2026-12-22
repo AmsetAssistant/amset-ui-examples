@@ -1,4 +1,4 @@
-import { Button, Card, TaskQueue, useMediaQuery, useNotifications, type QueueItem, type QueueSection } from '@amset/ui'
+import { Button, Card, TaskQueue, useMediaQuery, useNotifications, type QueueItem, type QueueSection } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { JOB_QUEUE } from '../../data/developer'

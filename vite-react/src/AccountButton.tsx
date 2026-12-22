@@ -1,4 +1,4 @@
-import { ActionMenu, Avatar, ButtonLink, IconButton, LogOutIcon, UserIcon, type MenuAction } from '@amset/ui'
+import { ActionMenu, Avatar, ButtonLink, IconButton, LogOutIcon, UserIcon, type MenuAction } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { navigate } from './router'

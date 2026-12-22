@@ -1,0 +1,40 @@
+/*
+ * The screen layout, the same in every app: placement only, no colors or typography, which belong to each
+ * library.
+ */
+.page {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.order-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+
+.order-form > h2 {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+.order-form > button,
+.order-form > .submit {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+
+.announcement {
+  margin: 0;
+  min-height: 1.5em;
+}
+
+.pagination {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 0.5rem;
+}

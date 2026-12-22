@@ -1,4 +1,4 @@
-import { Card, UserRoleEditor, useNotifications, type RoleUser } from '@amset/ui'
+import { Card, UserRoleEditor, useNotifications, type RoleUser } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AGENT_PEOPLE, AGENT_ROLES } from '../../data/agents'

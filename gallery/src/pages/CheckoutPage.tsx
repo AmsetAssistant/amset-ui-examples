@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, OrderSummary, PageHeader, Stack, subtotal, useNotifications, type AppliedCoupon, type OrderLine } from '@amset/ui'
+import { Card, Grid, GridItem, OrderSummary, PageHeader, Stack, subtotal, useNotifications, type AppliedCoupon, type OrderLine } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { CART_LINES, CURRENCY, ORDER_NUMBER, SHIPPING_METHODS } from '../data/orders'

@@ -13,7 +13,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@amset/ui": "^0.45.0",
+    "@amset-ui/react": "^0.45.0",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "react-hook-form": "^7.93.0",

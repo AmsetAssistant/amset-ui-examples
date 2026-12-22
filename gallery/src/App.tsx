@@ -13,7 +13,7 @@ import {
   TopBar,
   useMediaQuery,
   type NavSection,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { Suspense, useState, type CSSProperties, type ReactNode } from 'react'
 
 import { GROUPS, SCREENS, screenFor } from './catalog'
@@ -76,7 +76,7 @@ export function App(): ReactNode {
           siderWidth={SIDER_WIDTH}
           header={
             <TopBar
-              brand="@amset/ui gallery"
+              brand="@amset-ui/react gallery"
               skipTo={MAIN_ID}
               actions={
                 <>

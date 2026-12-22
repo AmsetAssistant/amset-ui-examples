@@ -1,4 +1,4 @@
-import { AgentApprovalDialog, Button, ShieldCheckIcon, Stack, Suggestions, Text, ToolCall, useNotifications, type AgentDecision, type ToolCallStatus } from '@amset/ui'
+import { AgentApprovalDialog, Button, ShieldCheckIcon, Stack, Suggestions, Text, ToolCall, useNotifications, type AgentDecision, type ToolCallStatus } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { PRICE_QUESTIONS } from '../../data/chat'

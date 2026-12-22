@@ -1,4 +1,4 @@
-import { ArtifactPanel, Prose, useNotifications } from '@amset/ui'
+import { ArtifactPanel, Prose, useNotifications } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { EMAIL_DRAFT } from '../../data/chat'

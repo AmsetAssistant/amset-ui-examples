@@ -1,4 +1,4 @@
-import { BellIcon, PageHeader, SlidersHorizontalIcon, Stack, Tabs, UserIcon, UsersIcon } from '@amset/ui'
+import { BellIcon, PageHeader, SlidersHorizontalIcon, Stack, Tabs, UserIcon, UsersIcon } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { NotificationsTab } from './settings/NotificationsTab'

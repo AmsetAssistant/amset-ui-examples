@@ -1,4 +1,4 @@
-import { DEFAULT_COLOR, textColor, type CascaderPath, type EditableColor } from '@amset/ui'
+import { DEFAULT_COLOR, textColor, type CascaderPath, type EditableColor } from '@amset-ui/react'
 
 import { INITIAL_DELIVERABLES, type Deliverable } from '../../data/forms'
 

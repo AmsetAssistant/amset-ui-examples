@@ -1,4 +1,4 @@
-import { AssistantPopup, Button, Stack, Text, useNotifications } from '@amset/ui'
+import { AssistantPopup, Button, Stack, Text, useNotifications } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AGENT_NAME } from '../../data/agents'

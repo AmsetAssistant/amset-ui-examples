@@ -1,0 +1,15 @@
+/*
+ * The shadcn stylesheet (`index.css`) is the one its installer generates and is left untouched. This only tells
+ * Tailwind where this app's classes are: the benchmark builds from a working folder and would not find them without it.
+ */
+@import './index.css';
+@source './**/*.tsx';
+
+/*
+ * With the factory theme, shadcn fails AA contrast in its destructive button: red on that same red at 10%
+ * (4.0:1 in the table and 3.82:1 in the dialog, measured with axe; the minimum is 4.5:1). It is fixed with its own
+ * theme variable: Tailwind's red 700 instead of 600. It is listed in the benchmark's caveats.
+ */
+:root {
+  --destructive: oklch(0.505 0.213 27.518);
+}

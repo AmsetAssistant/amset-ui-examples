@@ -9,7 +9,7 @@ import {
   Stack,
   useNotifications,
   type PermissionGrants,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { LOCKED_GRANTS, MY_PERMISSIONS, PERMISSION_ACTIONS, PERMISSION_MODULES, ROLE_GRANTS, ROLES } from '../../data/settings'

@@ -1,4 +1,4 @@
-import { Menubar, MenuPath, NavigationMenu, Stack, Text } from '@amset/ui'
+import { Menubar, MenuPath, NavigationMenu, Stack, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { MENUS, NAVIGATION } from '../../data/workspace'

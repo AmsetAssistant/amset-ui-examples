@@ -1,4 +1,4 @@
-import type { SavedView } from '@amset/ui'
+import type { SavedView } from '@amset-ui/react'
 import { useState } from 'react'
 
 import { INITIAL_VIEWS, type CustomerView } from './filters'

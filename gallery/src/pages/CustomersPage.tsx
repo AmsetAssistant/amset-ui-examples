@@ -1,4 +1,4 @@
-import { Button, EMPTY_SMART_FILTER, Grid, GridItem, PageHeader, PencilIcon, PlusIcon, SelectionBar, Stack, useMediaQuery, type SavedView } from '@amset/ui'
+import { Button, EMPTY_SMART_FILTER, Grid, GridItem, PageHeader, PencilIcon, PlusIcon, SelectionBar, Stack, useMediaQuery, type SavedView } from '@amset-ui/react'
 import { useMemo, useState, type ReactNode } from 'react'
 
 import { CUSTOMERS, type Customer, type Owner } from '../data/customers'

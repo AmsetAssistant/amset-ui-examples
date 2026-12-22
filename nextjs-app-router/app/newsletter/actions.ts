@@ -1,6 +1,6 @@
 'use server'
 
-import type { SubmitResponse } from '@amset/ui/form'
+import type { SubmitResponse } from '@amset-ui/react/form'
 
 import { NEWSLETTER_SCHEMA } from './schema'
 

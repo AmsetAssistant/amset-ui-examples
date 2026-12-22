@@ -1,4 +1,4 @@
-import { Card, LocalePicker, RadioGroup, RadioOption, SegmentedGroup, Stack, Text } from '@amset/ui'
+import { Card, LocalePicker, RadioGroup, RadioOption, SegmentedGroup, Stack, Text } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { CURRENCIES, LOCALES } from '../../data/settings'

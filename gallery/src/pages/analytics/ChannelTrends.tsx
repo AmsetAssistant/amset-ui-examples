@@ -1,4 +1,4 @@
-import { Card, ChartLegend, Grid, LineChart, StackedBarChart, Stack } from '@amset/ui'
+import { Card, ChartLegend, Grid, LineChart, StackedBarChart, Stack } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { CHANNEL_ORDERS, CHANNEL_SESSIONS, WEEKS } from '../../data/analytics'

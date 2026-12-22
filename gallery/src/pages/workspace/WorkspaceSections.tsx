@@ -1,4 +1,4 @@
-import { BoardInner, Card, Grid, SortableList, SortableListInner, Stack, Text, Title, useNotifications, type SortableItem } from '@amset/ui'
+import { BoardInner, Card, Grid, SortableList, SortableListInner, Stack, Text, Title, useNotifications, type SortableItem } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { APPENDICES, INITIAL_SECTIONS, REVIEW_BOARD } from '../../data/workspace'

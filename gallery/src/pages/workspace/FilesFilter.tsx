@@ -1,4 +1,4 @@
-import { Button, CompactGroup, TextField } from '@amset/ui'
+import { Button, CompactGroup, TextField } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 /** Filters the file tree by name; the button clears the filter. */

@@ -9,7 +9,7 @@ import {
   Stack,
   Tabs,
   UsageBadge,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MONTHLY_LIMITS, USAGE_RECORDS } from '../data/chat'

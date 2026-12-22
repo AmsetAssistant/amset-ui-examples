@@ -9,7 +9,7 @@ import {
   Stack,
   TextField,
   priceOf,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { BUSINESS_KINDS, COMPANY_SIZES, PLAN_FEATURES, PLAN_INTERVALS, PLANS } from '../../data/auth'

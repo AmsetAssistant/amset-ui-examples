@@ -1,4 +1,4 @@
-import { Card, PromptTemplateEditor } from '@amset/ui'
+import { Card, PromptTemplateEditor } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { PROMPT_TEMPLATE, PROMPT_VALUES, PROMPT_VARIABLES } from '../../data/agents'

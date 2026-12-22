@@ -1,4 +1,4 @@
-import type { AuditEntry, HistoryEntry, QueueSection, TestSuite, VirtualRow } from '@amset/ui'
+import type { AuditEntry, HistoryEntry, QueueSection, TestSuite, VirtualRow } from '@amset-ui/react'
 
 import { dateFromToday, dayFromToday } from './today'
 

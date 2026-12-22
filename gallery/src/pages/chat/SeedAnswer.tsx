@@ -1,4 +1,4 @@
-import { ArtifactCard, hostOf, InlineCitation, Reasoning, Sources, Stack, Text, ToolCall, sourceAnchor } from '@amset/ui'
+import { ArtifactCard, hostOf, InlineCitation, Reasoning, Sources, Stack, Text, ToolCall, sourceAnchor } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { Q4_SOURCES } from '../../data/chat'

@@ -1,4 +1,4 @@
-import type { CropAspect, FileListItem, MediaFolder, MediaItem, VideoChapter } from '@amset/ui'
+import type { CropAspect, FileListItem, MediaFolder, MediaItem, VideoChapter } from '@amset-ui/react'
 
 import { dayFromToday } from './today'
 

@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, NpsSurvey, Questionnaire, useNotifications, type Answers, type NpsSurveyProps } from '@amset/ui'
+import { Card, Grid, GridItem, NpsSurvey, Questionnaire, useNotifications, type Answers, type NpsSurveyProps } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { NPS_QUESTIONS, SURVEY_QUESTIONS } from '../../data/forms'

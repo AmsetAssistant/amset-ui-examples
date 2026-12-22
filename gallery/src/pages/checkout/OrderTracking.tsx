@@ -1,4 +1,4 @@
-import { Button, Card, Grid, GridItem, OrderStatus, OrderSummary, Result, type OrderAdjustment, type OrderLine, type OrderTax } from '@amset/ui'
+import { Button, Card, Grid, GridItem, OrderStatus, OrderSummary, Result, type OrderAdjustment, type OrderLine, type OrderTax } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CURRENCY, MILESTONES, ORDER_NUMBER, TRACKING } from '../../data/orders'

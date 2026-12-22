@@ -1,4 +1,4 @@
-import type { Availability } from '@amset/ui/seo'
+import type { Availability } from '@amset-ui/react/seo'
 
 /*
  * The content of the example store. In a real app this comes from your database or

@@ -1,4 +1,4 @@
-import type { AnchorSection, CookieCategory, FooterLink, FooterSection } from '@amset/ui'
+import type { AnchorSection, CookieCategory, FooterLink, FooterSection } from '@amset-ui/react'
 
 /** The help-center article: "How Northwind cut its invoicing time in half". */
 export const ARTICLE = {

@@ -1,4 +1,4 @@
-import { Alert, CardField, Checkbox, Stack, type CardData, type CardErrors } from '@amset/ui'
+import { Alert, CardField, Checkbox, Stack, type CardData, type CardErrors } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CHECKOUT_NOW } from '../../data/orders'

@@ -1,12 +1,12 @@
-// Checks that the gallery uses every public component of @amset/ui.
-// The list comes from the package itself (`@amset/ui/api.json`), so a component added
+// Checks that the gallery uses every public component of @amset-ui/react.
+// The list comes from the package itself (`@amset-ui/react/api.json`), so a component added
 // to the library and missing here fails `npm run coverage`.
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { createRequire } from 'node:module'
 import { join } from 'node:path'
 
 const SOURCE_DIR = new URL('../src', import.meta.url).pathname
-const IMPORT_FROM_LIBRARY = /import\s*(?:type\s*)?\{([^}]*)\}\s*from\s*'@amset\/ui(?:\/[a-z-]+)?'/g
+const IMPORT_FROM_LIBRARY = /import\s*(?:type\s*)?\{([^}]*)\}\s*from\s*'@amset-ui\/react(?:\/[a-z-]+)?'/g
 const SOURCE_FILE = /\.tsx?$/
 const TEST_FILE = /\.test\.tsx?$/
 
@@ -37,7 +37,7 @@ function importedNames(files) {
 }
 
 const require = createRequire(import.meta.url)
-const { components } = require('@amset/ui/api.json')
+const { components } = require('@amset-ui/react/api.json')
 const publicNames = [...new Set(components.map((component) => component.name))].filter((name) => !NOT_FOR_APPS.has(name))
 const used = importedNames(sourceFiles(SOURCE_DIR))
 if (used.has('AmsetProvider')) for (const name of INSIDE_AMSET_PROVIDER) used.add(name)

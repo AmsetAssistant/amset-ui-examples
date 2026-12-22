@@ -1,4 +1,4 @@
-import { Collapsible, Stack, Text, Title } from '@amset/ui'
+import { Collapsible, Stack, Text, Title } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { FAQS } from '../../data/article'

@@ -1,4 +1,4 @@
-import { Button, Checkbox, PasswordField, Stack, TextButton, TextField, useNotifications } from '@amset/ui'
+import { Button, Checkbox, PasswordField, Stack, TextButton, TextField, useNotifications } from '@amset-ui/react'
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
 import { emailError, onlyErrors, passwordError } from './rules'

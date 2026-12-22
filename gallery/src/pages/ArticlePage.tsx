@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, MailIcon, NoPrint, PageHeader, PrintOnly, Printable, ReadingProgress, RssIcon, Separator, SiteFooter, Stack, TableOfContents, Text } from '@amset/ui'
+import { Card, Grid, GridItem, MailIcon, NoPrint, PageHeader, PrintOnly, Printable, ReadingProgress, RssIcon, Separator, SiteFooter, Stack, TableOfContents, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { ARTICLE, ARTICLE_SECTIONS, FOOTER_LEGAL, FOOTER_SECTIONS } from '../data/article'

@@ -1,4 +1,4 @@
-import { Button, Result } from '@amset/ui'
+import { Button, Result } from '@amset-ui/react'
 import { Component, type ErrorInfo, type ReactNode } from 'react'
 
 interface Props {

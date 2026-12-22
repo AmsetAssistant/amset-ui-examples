@@ -1,4 +1,4 @@
-import { AddressField, Grid, MaskInput, Stack, TextField, type AddressErrors, type PostalAddress } from '@amset/ui'
+import { AddressField, Grid, MaskInput, Stack, TextField, type AddressErrors, type PostalAddress } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 export interface Contact {

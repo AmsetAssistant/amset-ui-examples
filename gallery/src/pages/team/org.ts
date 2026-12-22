@@ -1,4 +1,4 @@
-import type { OrgNode } from '@amset/ui'
+import type { OrgNode } from '@amset-ui/react'
 
 import type { Member } from '../../data/team'
 

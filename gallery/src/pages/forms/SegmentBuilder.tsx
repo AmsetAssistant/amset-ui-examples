@@ -13,7 +13,7 @@ import {
   type NumericRange,
   type QueryGroup,
   type QuickRangeProps,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { SEGMENT_CUSTOMERS, SEGMENT_FIELDS, SPEND_LAYOUT, SPEND_SUGGESTIONS, type SegmentCustomer } from '../../data/forms'

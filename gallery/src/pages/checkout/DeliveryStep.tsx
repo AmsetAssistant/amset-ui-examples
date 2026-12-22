@@ -1,4 +1,4 @@
-import { ShippingPicker } from '@amset/ui'
+import { ShippingPicker } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CHECKOUT_NOW, CURRENCY, SHIPPING_METHODS } from '../../data/orders'

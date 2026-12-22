@@ -1,14 +1,14 @@
 'use client'
 
-import { Alert, Card, Stack } from '@amset/ui'
-import { Form, FormCheckbox, FormTextField, SubmitButton, type SubmitResponse } from '@amset/ui/form'
+import { Alert, Card, Stack } from '@amset-ui/react'
+import { Form, FormCheckbox, FormTextField, SubmitButton, type SubmitResponse } from '@amset-ui/react/form'
 import { useState, type ReactNode } from 'react'
 
 import { subscribe } from './actions'
 import { NEWSLETTER_SCHEMA, type NewsletterValues } from './schema'
 
 /**
- * `Form` from `@amset/ui/form` checks the schema in the browser, then calls the
+ * `Form` from `@amset-ui/react/form` checks the schema in the browser, then calls the
  * Server Action; whatever the server rejects comes back on its field.
  * Try `taken@example.com` to see a server-side error. A short form shows each
  * error under its field only; `summary` is for long forms.

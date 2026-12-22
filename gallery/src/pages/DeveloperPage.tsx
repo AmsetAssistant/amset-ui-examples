@@ -1,4 +1,4 @@
-import { ConnectionStatus, Grid, PageHeader, Stack } from '@amset/ui'
+import { ConnectionStatus, Grid, PageHeader, Stack } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { ApiResponse } from './developer/ApiResponse'

@@ -1,4 +1,4 @@
-import { Button, Card, Checkbox, EmptyState, List, Stack, TextField, UsersIcon } from '@amset/ui'
+import { Button, Card, Checkbox, EmptyState, List, Stack, TextField, UsersIcon } from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 interface Customer {

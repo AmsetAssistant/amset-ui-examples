@@ -1,4 +1,4 @@
-import { Button, Center, ContextMenu, FileTree, LoadingDots, ScrollArea, Stack, Text, Tree, VisuallyHidden, useNotifications, type TreeNode } from '@amset/ui'
+import { Button, Center, ContextMenu, FileTree, LoadingDots, ScrollArea, Stack, Text, Tree, VisuallyHidden, useNotifications, type TreeNode } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { FILE_CONTEXT_ACTIONS, OUTLINE, WORKSPACE_FILE_DETAILS, WORKSPACE_PATHS } from '../../data/workspace'

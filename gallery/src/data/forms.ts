@@ -7,7 +7,7 @@ import type {
   RangeSuggestion,
   TransferItem,
   TreeNode,
-} from '@amset/ui'
+} from '@amset-ui/react'
 
 /** A deliverable of a project request, edited with RepeatableField. */
 export interface Deliverable {

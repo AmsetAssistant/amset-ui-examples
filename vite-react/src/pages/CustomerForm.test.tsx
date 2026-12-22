@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { amsetWrapper } from '@amset/ui/testing'
+import { amsetWrapper } from '@amset-ui/react/testing'
 import { describe, expect, it } from 'vitest'
 
 import { CustomerForm } from './CustomerForm'

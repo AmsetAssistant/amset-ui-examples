@@ -1,4 +1,4 @@
-import { Card, MediaManager, useNotifications, type MediaDetails, type MediaItem, type MediaType } from '@amset/ui'
+import { Card, MediaManager, useNotifications, type MediaDetails, type MediaItem, type MediaType } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { FOLDERS, LIBRARY } from '../../data/media'

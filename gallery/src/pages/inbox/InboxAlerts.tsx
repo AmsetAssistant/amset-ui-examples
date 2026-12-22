@@ -1,4 +1,4 @@
-import { Button, Drawer, NotificationCenter, NotificationTray, type CenterNotification } from '@amset/ui'
+import { Button, Drawer, NotificationCenter, NotificationTray, type CenterNotification } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MAIL_ALERTS } from '../../data/mail'

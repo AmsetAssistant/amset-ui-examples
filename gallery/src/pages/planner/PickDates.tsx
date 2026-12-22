@@ -16,7 +16,7 @@ import {
   YearPicker,
   type DateTimeRange,
   type DateRangePickerProps,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 type PlainDate = NonNullable<DateRangePickerProps['minValue']>

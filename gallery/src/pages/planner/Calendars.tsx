@@ -1,4 +1,4 @@
-import { Calendar, Card, Grid, GridItem, MonthCalendar, Stack, Text, YearAgenda } from '@amset/ui'
+import { Calendar, Card, Grid, GridItem, MonthCalendar, Stack, Text, YearAgenda } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { YEAR_EVENTS } from '../../data/planner'

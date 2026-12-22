@@ -1,4 +1,4 @@
-import { Card, ThreadList, useNotifications, type ThreadSummary } from '@amset/ui'
+import { Card, ThreadList, useNotifications, type ThreadSummary } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { THREADS } from '../../data/agents'

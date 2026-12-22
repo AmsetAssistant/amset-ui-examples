@@ -1,4 +1,4 @@
-import { Amount, Avatar, Button, Drawer, Grid, MailIcon, Select, Stack, Tag, Text } from '@amset/ui'
+import { Amount, Avatar, Button, Drawer, Grid, MailIcon, Select, Stack, Tag, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { OWNERS, type Customer, type Owner } from '../../data/customers'

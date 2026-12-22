@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { sitemapEntries } from '@amset/ui/seo'
+import { sitemapEntries } from '@amset-ui/react/seo'
 
 import { allPosts, allProducts, postPath, productPath } from './catalog'
 import { SITE_URL } from './seo'

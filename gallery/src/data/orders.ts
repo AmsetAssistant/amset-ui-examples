@@ -1,4 +1,4 @@
-import type { OrderLine, OrderMilestone, PostalAddress, ShippingMethod } from '@amset/ui'
+import type { OrderLine, OrderMilestone, PostalAddress, ShippingMethod } from '@amset-ui/react'
 
 /** The checkout pretends it is this morning, so delivery dates never drift. */
 export const CHECKOUT_NOW = new Date('2026-12-15T10:30:00')

@@ -1,4 +1,4 @@
-import { organization, siteSeo, webSite, type SeoImage } from '@amset/ui/seo'
+import { organization, siteSeo, webSite, type SeoImage } from '@amset-ui/react/seo'
 
 /*
  * One place for what every page shares: the public address, the site name and the

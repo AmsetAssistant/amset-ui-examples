@@ -1,4 +1,4 @@
-import { Avatar, Card, FormattedDate, Grid, GridItem, Rating, RatingSummary, Stack, Text, TextButton, Title } from '@amset/ui'
+import { Avatar, Card, FormattedDate, Grid, GridItem, Rating, RatingSummary, Stack, Text, TextButton, Title } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { BREAKDOWN, REVIEWS, type Review } from '../../data/products'

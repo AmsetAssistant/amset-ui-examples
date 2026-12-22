@@ -1,4 +1,4 @@
-import { Avatar, Button, ClockIcon, Flag, HoverCard, Link, NoPrint, PrinterIcon, ShareButton, Stack, Text, Tooltip, useNotifications } from '@amset/ui'
+import { Avatar, Button, ClockIcon, Flag, HoverCard, Link, NoPrint, PrinterIcon, ShareButton, Stack, Text, Tooltip, useNotifications } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { ARTICLE, AUTHORS, type Author } from '../../data/article'

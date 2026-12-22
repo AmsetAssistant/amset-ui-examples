@@ -1,4 +1,4 @@
-import { Avatar, Button, Card, PageHeader, Stack, Tag, Text } from '@amset/ui'
+import { Avatar, Button, Card, PageHeader, Stack, Tag, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { navigate } from '../router'

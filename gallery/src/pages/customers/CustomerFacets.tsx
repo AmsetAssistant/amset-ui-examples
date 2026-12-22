@@ -1,4 +1,4 @@
-import { Accordion, Card, FilterGroup, Stack, type FacetOption } from '@amset/ui'
+import { Accordion, Card, FilterGroup, Stack, type FacetOption } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import type { Customer } from '../../data/customers'

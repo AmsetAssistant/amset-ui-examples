@@ -1,4 +1,4 @@
-import { Attachment, ModelSelector, PromptInput, Stack, type ModelSelection } from '@amset/ui'
+import { Attachment, ModelSelector, PromptInput, Stack, type ModelSelection } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MODEL_PROVIDERS } from '../../data/chat'

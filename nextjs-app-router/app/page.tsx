@@ -1,4 +1,4 @@
-import { Card, Code, List, PageHeader, Stack } from '@amset/ui'
+import { Card, Code, List, PageHeader, Stack } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { SITE_DESCRIPTION, SITE_NAME, pageSeo, siteImage } from './seo'
@@ -57,7 +57,7 @@ const WHAT_TO_LOOK_AT = [
 export default function HomePage(): ReactNode {
   return (
     <Stack gap="lg">
-      <PageHeader title={SITE_NAME} description="An SEO-ready store built with @amset/ui and the Next.js App Router. Open any page's source." />
+      <PageHeader title={SITE_NAME} description="An SEO-ready store built with @amset-ui/react and the Next.js App Router. Open any page's source." />
       <Card title="What to look at">
         <List items={WHAT_TO_LOOK_AT} marker="number" label="What to look at" />
       </Card>

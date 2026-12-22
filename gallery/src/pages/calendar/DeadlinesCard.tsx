@@ -1,4 +1,4 @@
-import { Card, Countdown, SLAIndicator, Stack, Text } from '@amset/ui'
+import { Card, Countdown, SLAIndicator, Stack, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { DEADLINES, NOW, PAYROLL_CUTOFF, type Deadline } from '../../data/events'

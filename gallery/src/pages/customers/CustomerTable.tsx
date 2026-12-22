@@ -1,4 +1,4 @@
-import { Avatar, Stack, Table, Tag, Text, type TableColumn } from '@amset/ui'
+import { Avatar, Stack, Table, Tag, Text, type TableColumn } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import type { Customer } from '../../data/customers'

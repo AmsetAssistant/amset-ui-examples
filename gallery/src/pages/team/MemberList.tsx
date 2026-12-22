@@ -1,4 +1,4 @@
-import { Avatar, Card, Select, Stack, Text } from '@amset/ui'
+import { Avatar, Card, Select, Stack, Text } from '@amset-ui/react'
 import type { CSSProperties, ReactNode } from 'react'
 
 import { ROLES, type Member, type Role } from '../../data/team'

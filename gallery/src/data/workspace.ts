@@ -1,4 +1,4 @@
-import type { BoardColumn, MenuAction, MenubarMenu, NavigationMenuItem, SortableItem, TreeNode } from '@amset/ui'
+import type { BoardColumn, MenuAction, MenubarMenu, NavigationMenuItem, SortableItem, TreeNode } from '@amset-ui/react'
 
 import { dayFromToday } from './today'
 

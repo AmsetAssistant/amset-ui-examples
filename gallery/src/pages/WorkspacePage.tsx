@@ -1,4 +1,4 @@
-import { Affix, Button, Card, CompassIcon, Grid, GridItem, KeyCombo, PageHeader, Stack, Switch, Title } from '@amset/ui'
+import { Affix, Button, Card, CompassIcon, Grid, GridItem, KeyCombo, PageHeader, Stack, Switch, Title } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { WorkspaceAssets } from './workspace/WorkspaceAssets'

@@ -4,3 +4,5 @@ dist/
 next-env.d.ts
 *.tsbuildinfo
 .DS_Store
+# What the benchmark builds while it measures (deleted at the end).
+.work/

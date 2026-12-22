@@ -13,7 +13,7 @@ import {
   useNotifications,
   variant,
   type Selection,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AXES, BREAKDOWN, COLORS, CURRENCY, GUIDE_MEASURES, GUIDE_SIZES, PRODUCT, VARIANTS } from '../../data/products'

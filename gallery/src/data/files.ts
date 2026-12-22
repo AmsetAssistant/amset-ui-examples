@@ -1,4 +1,4 @@
-import type { FileEntry } from '@amset/ui'
+import type { FileEntry } from '@amset-ui/react'
 
 /** A stored item: a FileEntry plus the folder it lives in (`null` for the root). */
 export interface StoredFile extends FileEntry {

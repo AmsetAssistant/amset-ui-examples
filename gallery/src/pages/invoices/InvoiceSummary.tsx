@@ -1,4 +1,4 @@
-import { Card, Grid, Stat } from '@amset/ui'
+import { Card, Grid, Stat } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import type { Invoice } from '../../data/invoices'

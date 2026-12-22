@@ -1,4 +1,4 @@
-import { Grid, GridItem } from '@amset/ui'
+import { Grid, GridItem } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { SubmittedResult } from './SubmittedResult'

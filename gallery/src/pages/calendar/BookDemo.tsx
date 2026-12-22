@@ -1,4 +1,4 @@
-import { Button, Card, SlotPicker, Stack, Text, type AgendaDay, type SelectedSlot } from '@amset/ui'
+import { Button, Card, SlotPicker, Stack, Text, type AgendaDay, type SelectedSlot } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { shortDate } from '../../data/today'

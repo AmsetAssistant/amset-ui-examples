@@ -1,7 +1,7 @@
 import {
   Button, ConfirmAction, FileTextIcon, IconButton, InlineConfirmation, Item, ItemGroup, LoadMoreButton, Pagination, Stack, Text, Title,
   Trash2Icon, useNotifications,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ACTIVITY, RECENT_DOCS, type RecentDoc } from '../../data/workspace'

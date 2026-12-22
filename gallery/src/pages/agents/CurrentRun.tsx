@@ -1,4 +1,4 @@
-import { Card, ConversationDownload, FeedbackBar, Stack, useNotifications, type FeedbackValue } from '@amset/ui'
+import { Card, ConversationDownload, FeedbackBar, Stack, useNotifications, type FeedbackValue } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { RUN_TITLE, TRANSCRIPT } from '../../data/agents'

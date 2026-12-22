@@ -1,4 +1,4 @@
-import { Fieldset, MentionField, NumberField, RepeatableField, Stack, TextField, TransferList } from '@amset/ui'
+import { Fieldset, MentionField, NumberField, RepeatableField, Stack, TextField, TransferList } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { MENTION_PEOPLE, MODULES, type Deliverable } from '../../data/forms'

@@ -1,6 +1,6 @@
-import { AmsetProvider, INITIAL_THEME_SCRIPT } from '@amset/ui'
-import { NextRouterProvider } from '@amset/ui/next'
-import { JsonLd, jsonLdGraph } from '@amset/ui/seo'
+import { AmsetProvider, INITIAL_THEME_SCRIPT } from '@amset-ui/react'
+import { NextRouterProvider } from '@amset-ui/react/next'
+import { JsonLd, jsonLdGraph } from '@amset-ui/react/seo'
 import type { Metadata, Viewport } from 'next'
 import type { ReactNode } from 'react'
 
@@ -39,8 +39,8 @@ interface Props {
  * The saved theme is applied in <head>, BEFORE the first paint: without the script,
  * someone who picked dark would see a light flash on every load.
  * `suppressHydrationWarning` covers the `data-theme` the script sets on <html>
- * before React hydrates. Without a provider the library speaks Spanish (es-ES),
- * so the locale is set explicitly.
+ * before React hydrates. Without a provider the library speaks English (en-US);
+ * the locale is still set explicitly.
  */
 export default function RootLayout({ children }: Props): ReactNode {
   return (

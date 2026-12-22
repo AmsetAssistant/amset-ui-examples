@@ -1,4 +1,4 @@
-import type { GalleryImage, GuideMeasure, GuideSize, ProductVariant, RatingSegment, VariantAxis } from '@amset/ui'
+import type { GalleryImage, GuideMeasure, GuideSize, ProductVariant, RatingSegment, VariantAxis } from '@amset-ui/react'
 
 export const CURRENCY = 'EUR'
 export const PRODUCT = {

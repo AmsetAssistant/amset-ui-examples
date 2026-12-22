@@ -1,4 +1,4 @@
-import { Button, Card, EMPTY_CARD, Stack, Steps, cardErrors, type AddressErrors, type CardData, type CardErrors, type PostalAddress } from '@amset/ui'
+import { Button, Card, EMPTY_CARD, Stack, Steps, cardErrors, type AddressErrors, type CardData, type CardErrors, type PostalAddress } from '@amset-ui/react'
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 
 import { CHECKOUT_NOW, EMPTY_US_ADDRESS } from '../../data/orders'

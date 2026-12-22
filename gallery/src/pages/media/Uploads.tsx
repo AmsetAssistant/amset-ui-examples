@@ -1,4 +1,4 @@
-import { Card, FileUpload, Grid, ImageCropDialog, Stack, Text, Thumbnail, Uploader, useNotifications, type CroppedImage } from '@amset/ui'
+import { Card, FileUpload, Grid, ImageCropDialog, Stack, Text, Thumbnail, Uploader, useNotifications, type CroppedImage } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { LOGO } from '../../data/media'

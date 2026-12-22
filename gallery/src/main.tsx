@@ -1,4 +1,4 @@
-import { AmsetProvider } from '@amset/ui'
+import { AmsetProvider } from '@amset-ui/react'
 import { StrictMode, type ReactNode } from 'react'
 import { createRoot } from 'react-dom/client'
 

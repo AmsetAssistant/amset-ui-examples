@@ -1,4 +1,4 @@
-import { Avatar, Button, Card, Select, SendIcon, Stack, Tag, Text, TextField } from '@amset/ui'
+import { Avatar, Button, Card, Select, SendIcon, Stack, Tag, Text, TextField } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ROLES, type Role } from '../../data/team'

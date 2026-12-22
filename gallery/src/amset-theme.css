@@ -1,6 +1,6 @@
 /* Generado por "npx amset-ui theme" - no editar a mano.
  * Va sin @layer a proposito: asi gana sobre la capa amset-ui sin !important.
- * Importalo DESPUES de @amset/ui/styles.css. */
+ * Importalo DESPUES de @amset-ui/react/styles.css. */
 :root {
   --amset-accent: oklch(0.5 0.2152 262.88);
   --amset-accent-hover: oklch(0.45 0.2152 262.88);

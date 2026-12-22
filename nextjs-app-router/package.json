@@ -12,7 +12,7 @@
     "theme": "amset-ui theme"
   },
   "dependencies": {
-    "@amset/ui": "^0.45.0",
+    "@amset-ui/react": "^0.45.0",
     "next": "^16.4.6",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",

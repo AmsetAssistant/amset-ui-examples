@@ -1,4 +1,4 @@
-import { EMPTY_SMART_FILTER, smartFilter, type AppliedFilter, type QueryField, type QuickFilter, type SavedView, type SmartFilterValue } from '@amset/ui'
+import { EMPTY_SMART_FILTER, smartFilter, type AppliedFilter, type QueryField, type QuickFilter, type SavedView, type SmartFilterValue } from '@amset-ui/react'
 
 import { OWNERS, PLANS, STATUSES, type Customer } from '../../data/customers'
 

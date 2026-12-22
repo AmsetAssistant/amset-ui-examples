@@ -1,5 +1,5 @@
-import { Alert, Card, Center, Code, PageHeader, Stack } from '@amset/ui'
-import { Form, FormPasswordField, FormTextField, SubmitButton, type SubmitResponse } from '@amset/ui/form'
+import { Alert, Card, Center, Code, PageHeader, Stack } from '@amset-ui/react'
+import { Form, FormPasswordField, FormTextField, SubmitButton, type SubmitResponse } from '@amset-ui/react/form'
 import type { ReactNode } from 'react'
 import { z } from 'zod'
 
@@ -11,13 +11,13 @@ import { safeReturnPath } from '../session/returnPath'
 /** The same schema would validate the request on the server. */
 const SIGN_IN_SCHEMA = z.object({
   email: z.email('This does not look like an email address.'),
-  password: z.string().min(1, 'Enter your password.'),
+  password: z.string('Enter your password.').min(1, 'Enter your password.'),
 })
 
 type SignInValues = z.infer<typeof SIGN_IN_SCHEMA>
 
 /**
- * `Form` (from `@amset/ui/form`, on top of react-hook-form) validates with the
+ * `Form` (from `@amset-ui/react/form`, on top of react-hook-form) validates with the
  * schema, moves the focus to the first wrong field and blocks double submits;
  * `SubmitButton` spins on its own while `onSubmit` runs.
  */

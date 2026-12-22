@@ -10,7 +10,7 @@ import {
   withRecent,
   type ListOption,
   type SearchScope,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { RECENT_SEARCHES, type MailThread } from '../../data/mail'

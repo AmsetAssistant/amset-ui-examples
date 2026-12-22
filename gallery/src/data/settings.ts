@@ -1,4 +1,4 @@
-import type { CheckboxGroupOption, ListOption, PermissionAction, PermissionGrants, PermissionModule } from '@amset/ui'
+import type { CheckboxGroupOption, ListOption, PermissionAction, PermissionGrants, PermissionModule } from '@amset-ui/react'
 
 export interface Profile {
   readonly name: string

@@ -1,4 +1,4 @@
-import { BulkEditPanel, Dialog, type BulkChange } from '@amset/ui'
+import { BulkEditPanel, Dialog, type BulkChange } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { BULK_FIELDS } from './bulkEdit'

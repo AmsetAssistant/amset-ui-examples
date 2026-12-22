@@ -1,4 +1,4 @@
-import { PageHeader, Stack } from '@amset/ui'
+import { PageHeader, Stack } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { Behaviour } from './analytics/Behaviour'

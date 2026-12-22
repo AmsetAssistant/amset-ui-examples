@@ -12,7 +12,7 @@ import {
   withAnswer,
   type Comment,
   type Message,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ME, type MailThread } from '../../data/mail'

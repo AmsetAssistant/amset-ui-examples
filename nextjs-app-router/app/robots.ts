@@ -1,5 +1,5 @@
 import type { MetadataRoute } from 'next'
-import { robotsRules } from '@amset/ui/seo'
+import { robotsRules } from '@amset-ui/react/seo'
 
 import { SITE_URL } from './seo'
 

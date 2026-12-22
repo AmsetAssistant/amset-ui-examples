@@ -1,4 +1,4 @@
-import { Card, Timeline, useNotifications, type TimelineTask } from '@amset/ui'
+import { Card, Timeline, useNotifications, type TimelineTask } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MILESTONES } from '../../data/planner'

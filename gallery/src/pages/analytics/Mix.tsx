@@ -1,4 +1,4 @@
-import { Card, Grid, RadarChart, Stack, SunburstChart, TreemapChart, WaffleChart } from '@amset/ui'
+import { Card, Grid, RadarChart, Stack, SunburstChart, TreemapChart, WaffleChart } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CATEGORIES, COMPETITORS, COMPETITORS_AXES, CUSTOMERS_BY_PLAN, REGIONS } from '../../data/analytics'

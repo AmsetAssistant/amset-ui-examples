@@ -1,4 +1,4 @@
-import { Button, Card, Grid, InstallmentCalculator, MoneyField, Stack, type InstallmentPlan } from '@amset/ui'
+import { Button, Card, Grid, InstallmentCalculator, MoneyField, Stack, type InstallmentPlan } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 const DEFAULT_MONTHS = 3

@@ -10,7 +10,7 @@ import {
   type OrderTax,
   type PostalAddress,
   type ShippingMethod,
-} from '@amset/ui'
+} from '@amset-ui/react'
 
 import { COUPONS, SALES_TAX_RATE } from '../../data/orders'
 

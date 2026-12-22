@@ -1,4 +1,4 @@
-import { Card, CandlestickChart, ScatterChart, Stack, Text, type ScatterPointPress } from '@amset/ui'
+import { Card, CandlestickChart, ScatterChart, Stack, Text, type ScatterPointPress } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { CAMPAIGNS, CPC_WEEKS } from '../../data/analytics'

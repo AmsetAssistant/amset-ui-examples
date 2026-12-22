@@ -1,4 +1,4 @@
-import { Breadcrumbs, GlobalAlert, IdleWarning, RouteLink, useIdle, useShortcut, type Crumb } from '@amset/ui'
+import { Breadcrumbs, GlobalAlert, IdleWarning, RouteLink, useIdle, useShortcut, type Crumb } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { SCREENS, type Screen } from './catalog'

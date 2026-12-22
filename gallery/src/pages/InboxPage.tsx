@@ -1,4 +1,4 @@
-import { Button, EmptyState, Grid, GridItem, PageHeader, PenSquareIcon, Stack, useNotifications } from '@amset/ui'
+import { Button, EmptyState, Grid, GridItem, PageHeader, PenSquareIcon, Stack, useNotifications } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { MAIL_THREADS, type MailThread } from '../data/mail'

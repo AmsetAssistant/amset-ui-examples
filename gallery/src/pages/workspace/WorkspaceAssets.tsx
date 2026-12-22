@@ -1,6 +1,6 @@
 import {
   Button, Card, ConfirmAction, DragSelectArea, Grid, Icon, OverflowList, Ribbon, Stack, Tag, Text, Title, Trash2Icon, useNotifications,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { ASSETS, DOCUMENT_TAGS, type Asset } from '../../data/workspace'

@@ -15,7 +15,7 @@ import {
   type NodeRunState,
   type Workflow,
   type WorkflowNode,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { CURRENT_USER_ID, INITIAL_APPROVAL, INITIAL_WORKFLOW, NODE_TYPES } from '../data/workflow'
 
 const STEP_DURATION_MS = 700

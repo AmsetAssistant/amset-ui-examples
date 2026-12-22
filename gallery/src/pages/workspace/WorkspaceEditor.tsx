@@ -1,7 +1,7 @@
 import {
   BookmarkIcon, Card, FindBar, RichTextToolbar, SelectionToolbar, Stack, Text, TextArea, useNotifications,
   type RichTextCommand, type RichTextFormat, type SelectionAction,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { DOCUMENT_QUOTE, DOCUMENT_TEXT } from '../../data/workspace'

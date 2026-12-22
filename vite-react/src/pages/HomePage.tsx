@@ -1,4 +1,4 @@
-import { Card, Code, List, PageHeader, Stack } from '@amset/ui'
+import { Card, Code, List, PageHeader, Stack } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 const NEXT_STEPS = [
@@ -24,7 +24,7 @@ const NEXT_STEPS = [
     content: (
       <>
         Open <Code>Account</Code>: a private page. Sign in with the demo account; the session lives in a{' '}
-        <Code>zustand</Code> store and the form uses <Code>@amset/ui/form</Code> with a <Code>zod</Code> schema.
+        <Code>zustand</Code> store and the form uses <Code>@amset-ui/react/form</Code> with a <Code>zod</Code> schema.
       </>
     ),
   },

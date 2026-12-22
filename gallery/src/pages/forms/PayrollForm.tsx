@@ -14,7 +14,7 @@ import {
   validatePlate,
   validateSocialSecurity,
   type TimeRange,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type FormEvent, type ReactNode } from 'react'
 
 import { FormWithResult } from './FormWithResult'

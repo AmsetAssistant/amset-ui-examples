@@ -1,4 +1,4 @@
-import { Card, Copyable, Grid, LiveClock, Stack, Stat, Text, useNotifications } from '@amset/ui'
+import { Card, Copyable, Grid, LiveClock, Stack, Stat, Text, useNotifications } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { API_BASE, RELEASE } from '../../data/developer'

@@ -1,4 +1,4 @@
-import type { InvoiceLine } from '@amset/ui'
+import type { InvoiceLine } from '@amset-ui/react'
 
 import { dayFromToday } from './today'
 

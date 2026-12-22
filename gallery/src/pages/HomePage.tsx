@@ -1,4 +1,4 @@
-import { Card, Grid, KeyCombo, List, PageHeader, Stack, Text, Title, type ListItem } from '@amset/ui'
+import { Card, Grid, KeyCombo, List, PageHeader, Stack, Text, Title, type ListItem } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { GROUPS, SCREENS } from '../catalog'
@@ -20,8 +20,8 @@ export default function HomePage(): ReactNode {
   return (
     <Stack gap="lg">
       <PageHeader
-        title="@amset/ui gallery"
-        description={`${SCREENS.length} screens you would build in a real product, made only with @amset/ui components and sample data that lives in memory.`}
+        title="@amset-ui/react gallery"
+        description={`${SCREENS.length} screens you would build in a real product, made only with @amset-ui/react components and sample data that lives in memory.`}
       />
       <Card title="Get around with the keyboard">
         <List label="Keyboard shortcuts" items={SHORTCUTS} spacing="tight" />

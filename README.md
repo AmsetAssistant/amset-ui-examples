@@ -1,15 +1,16 @@
-# @amset/ui examples
+# @amset-ui/react examples
 
-Working apps that use [`@amset/ui`](https://www.npmjs.com/package/@amset/ui), the accessible
-React component library by AMSET:
+Working apps that use [`@amset-ui/react`](https://www.npmjs.com/package/@amset-ui/react), the accessible
+React component library by AMSET, and the benchmark that weighs it against other libraries:
 
 | Folder | What it shows |
 | --- | --- |
 | [`gallery`](./gallery) | **24 complete screens** (dashboard, CRM, invoices, kanban, analytics, planner, AI agents, chat, checkout, files, media, forms, developer tools...) using every public component, built with Vite + React, with sample data kept in memory. |
-| [`vite-react`](./vite-react) | A small Vite + React app: app shell, a validated form, an optional **sign-in kept in a zustand store** with a private page, and **component tests** with Vitest and `@amset/ui/testing`. |
-| [`nextjs-app-router`](./nextjs-app-router) | A small shop on the Next.js App Router with **full SEO** from `@amset/ui/seo`: static product and blog pages, metadata, generated share pictures, JSON-LD, FAQ, `robots.txt`, `sitemap.xml`, a web manifest, and a form that posts to a Server Action. |
+| [`vite-react`](./vite-react) | A small Vite + React app: app shell, a validated form, an optional **sign-in kept in a zustand store** with a private page, and **component tests** with Vitest and `@amset-ui/react/testing`. |
+| [`nextjs-app-router`](./nextjs-app-router) | A small shop on the Next.js App Router with **full SEO** from `@amset-ui/react/seo`: static product and blog pages, metadata, generated share pictures, JSON-LD, FAQ, `robots.txt`, `sitemap.xml`, a web manifest, and a form that posts to a Server Action. |
+| [`benchmark`](./benchmark) | **The weight benchmark**: the same pieces and the same screen written with `@amset-ui/react`, react-aria-components, shadcn/ui, HeroUI, antd, MUI and Mantine, with pinned versions and the scripts that measure them. The numbers are in [`benchmark/RESULTS.md`](./benchmark/RESULTS.md). |
 
-This repository only shows how to **use** the library, which you install from npm.
+The library itself is not here: you install it from npm.
 
 ## Run an example
 
@@ -29,8 +30,26 @@ to regenerate the theme after changing `amset-ui.config.js`. Also:
 
 - `gallery`: `npm run test:e2e` opens every screen in a real browser and fails on any error
   (run `npx playwright install chromium` once before).
-- `gallery`: `npm run coverage` checks that every public component of the installed `@amset/ui` appears on some screen, and lists any that are missing
+- `gallery`: `npm run coverage` checks that every public component of the installed `@amset-ui/react` appears on some screen, and lists any that are missing
 - `vite-react`: `npm test` runs the form and sign-in tests.
+
+## The benchmark
+
+`benchmark` is how the figures on [amsetui.com](https://amsetui.com/calidad/) are obtained, published so that anyone
+can repeat them. It measures three things: the gzip weight of asking each library for the same pieces, the same
+orders screen written with five of them and opened in a real Chromium (weight, hydration, a walkthrough by role and
+axe), and what each one leaves in `node_modules`.
+
+```bash
+cd amset-ui-examples/benchmark
+npm ci
+npx playwright install chromium
+npm run measure
+```
+
+`@amset-ui/react` wins some of those tables and loses others, and all of them are in
+[`RESULTS.md`](./benchmark/RESULTS.md). How each figure is measured, and what had to be adapted in each library, is
+in its [README](./benchmark/README.md).
 
 ## The gallery
 
@@ -63,7 +82,7 @@ and ends when the tab closes. Routes marked `private` in `src/routes.ts` send vi
 sign-in page and bring them back afterwards. The demo account is `demo@example.com` /
 `northwind`; `src/session/api.ts` is the only file to swap for your real backend.
 
-The form is `Form` from `@amset/ui/form` with a zod schema: it checks the fields in the
+The form is `Form` from `@amset-ui/react/form` with a zod schema: it checks the fields in the
 browser, and a wrong password comes back from the server as a message on the form.
 
 | | |
@@ -104,7 +123,7 @@ Run `npm run build && npm start`, then open the page source of a product to see 
 | The form | `src/pages/CustomerForm.tsx` | `app/customers/CustomerForm.tsx` |
 | Form with a zod schema and server errors | `src/pages/SignInPage.tsx` | `app/newsletter/` (Server Action) |
 | Session and private pages | `src/session/`, `src/routes.ts`, `src/AccountButton.tsx` | |
-| Library links that navigate without reloading | `src/router.ts` + `RouterProvider` | `NextRouterProvider` from `@amset/ui/next` |
+| Library links that navigate without reloading | `src/router.ts` + `RouterProvider` | `NextRouterProvider` from `@amset-ui/react/next` |
 | Your brand colour | `amset-ui.config.js` | `amset-ui.config.js` |
 | Component tests | `vitest.config.ts`, `src/test-setup.ts`, `src/pages/CustomerForm.test.tsx` | |
 | SEO | | `app/seo.ts`, `app/products/[slug]/page.tsx`, `app/blog/[slug]/page.tsx`, `app/faq/page.tsx`, `app/robots.ts`, `app/sitemap.ts` |
@@ -121,7 +140,7 @@ A few things worth knowing:
 - **Next.js:** pages are Server Components. Only the shell and the form are client
   components (`'use client'`).
 - **Testing:** the library imports its own CSS, so Vitest has to process the package
-  (`server.deps.inline: ['@amset/ui']`). `installAmsetTestEnvironment()` adds what jsdom
+  (`server.deps.inline: ['@amset-ui/react']`). `installAmsetTestEnvironment()` adds what jsdom
   lacks, and `amsetWrapper('en-US')` wraps each render in the provider.
 - **SEO:** `siteSeo()` sets the site defaults once and returns `pageSeo()` for each page's
   `metadata`. Structured data goes in a `<JsonLd>` element.
@@ -129,13 +148,12 @@ A few things worth knowing:
 ## Start your own app
 
 ```bash
-npx amset-ui create my-app                  # Next.js (App Router)
-npx amset-ui create my-app --template vite  # Vite + React
+npx -p @amset-ui/react amset-ui create my-app                  # Next.js (App Router)
+npx -p @amset-ui/react amset-ui create my-app --template vite  # Vite + React
 ```
 
 Then `npx amset-ui doctor` tells you if something in the project is misconfigured.
 
 ## Licence
 
-The example code in this repository is released under the [MIT licence](./LICENSE): copy it
-into your own projects as you like. `@amset/ui` has its own licence, included in the npm package.
+[MIT](./LICENSE), like `@amset-ui/react` itself: copy it into your own projects as you like.

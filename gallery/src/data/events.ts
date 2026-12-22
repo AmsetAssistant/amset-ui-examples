@@ -1,4 +1,4 @@
-import type { AgendaDay, AgendaEvent, TimelineEvent, TimelineResource } from '@amset/ui'
+import type { AgendaDay, AgendaEvent, TimelineEvent, TimelineResource } from '@amset-ui/react'
 
 import { dateFromToday, dayFromToday } from './today'
 

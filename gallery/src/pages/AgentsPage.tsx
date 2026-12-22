@@ -1,4 +1,4 @@
-import { Grid, GridItem, PageHeader, Stack } from '@amset/ui'
+import { Grid, GridItem, PageHeader, Stack } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { Access } from './agents/Access'

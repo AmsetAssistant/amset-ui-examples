@@ -1,6 +1,6 @@
 import { render, screen } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
-import { amsetWrapper } from '@amset/ui/testing'
+import { amsetWrapper } from '@amset-ui/react/testing'
 import { afterEach, describe, expect, it } from 'vitest'
 
 import { DEMO_ACCOUNT } from '../session/api'

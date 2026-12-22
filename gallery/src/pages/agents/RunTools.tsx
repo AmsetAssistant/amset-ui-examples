@@ -1,4 +1,4 @@
-import { Checkpoint, Stack, Text, ToolCall, ToolCallGroup, ToolCallRenderers, type ToolCallRenderer } from '@amset/ui'
+import { Checkpoint, Stack, Text, ToolCall, ToolCallGroup, ToolCallRenderers, type ToolCallRenderer } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { DOCS_QUERY, DOCS_RESULT, LATE_ORDERS, ORDERS_QUERY, ORDERS_RESULT, REFUND_TOTAL } from '../../data/agents'

@@ -1,4 +1,4 @@
-import { Card, Grid, GridItem, Stack, Text, WeeklySchedule, WorkCalendarView, type WeekSchedule } from '@amset/ui'
+import { Card, Grid, GridItem, Stack, Text, WeeklySchedule, WorkCalendarView, type WeekSchedule } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { HOLIDAYS, OPENING_HOURS } from '../../data/planner'

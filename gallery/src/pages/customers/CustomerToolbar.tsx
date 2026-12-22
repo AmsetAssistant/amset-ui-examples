@@ -1,4 +1,4 @@
-import { AppliedFilters, SavedViewsManager, SmartFilterBar, type SavedView } from '@amset/ui'
+import { AppliedFilters, SavedViewsManager, SmartFilterBar, type SavedView } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { appliedFacets, FIELDS, NO_FACETS, QUICK_FILTERS, withoutFacet, type CustomerView } from './filters'

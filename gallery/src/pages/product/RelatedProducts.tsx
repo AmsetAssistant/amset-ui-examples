@@ -1,4 +1,4 @@
-import { Carousel, ProductCard } from '@amset/ui'
+import { Carousel, ProductCard } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { CURRENCY, RELATED } from '../../data/products'

@@ -1,4 +1,4 @@
-import { Button, PageHeader, PlusIcon, Stack } from '@amset/ui'
+import { Button, PageHeader, PlusIcon, Stack } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { INVOICES, type Invoice } from '../data/invoices'

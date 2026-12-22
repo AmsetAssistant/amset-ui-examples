@@ -23,7 +23,7 @@ import {
   TextCursorInputIcon,
   UsersIcon,
   WorkflowIcon,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 /** One screen of the gallery: where it lives, what it is called and what it shows. */
@@ -33,7 +33,7 @@ export interface Screen {
   readonly summary: string
   readonly icon: ReactNode
   readonly group: ScreenGroup
-  /** The main @amset/ui components the screen is built with, shown under its title. */
+  /** The main @amset-ui/react components the screen is built with, shown under its title. */
   readonly components: readonly string[]
 }
 

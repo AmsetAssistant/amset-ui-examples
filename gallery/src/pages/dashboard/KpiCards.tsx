@@ -1,4 +1,4 @@
-import { AnimatedNumber, Card, Grid, Stack, Stat, Trend } from '@amset/ui'
+import { AnimatedNumber, Card, Grid, Stack, Stat, Trend } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { KPIS, type Kpi } from '../../data/dashboard'

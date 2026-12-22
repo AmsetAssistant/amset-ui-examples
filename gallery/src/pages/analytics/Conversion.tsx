@@ -1,4 +1,4 @@
-import { Card, FunnelChart, Grid, SankeyChart } from '@amset/ui'
+import { Card, FunnelChart, Grid, SankeyChart } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { FUNNEL, SANKEY_LINKS, SANKEY_NODES } from '../../data/analytics'

@@ -1,4 +1,4 @@
-import { Plan, Stack, Subagent, useNotifications, type PlanStep } from '@amset/ui'
+import { Plan, Stack, Subagent, useNotifications, type PlanStep } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { AGENT_MODEL, ANALYST_RESULT, ANALYST_TOOLS, PLAN_STEPS } from '../../data/agents'

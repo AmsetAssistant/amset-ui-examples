@@ -1,4 +1,4 @@
-import { Amount, SegmentedGroup, Stack, Table, Tag, type TableColumn } from '@amset/ui'
+import { Amount, SegmentedGroup, Stack, Table, Tag, type TableColumn } from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { INVOICE_STATUSES, type Invoice } from '../../data/invoices'

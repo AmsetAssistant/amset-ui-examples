@@ -1,6 +1,6 @@
 'use client'
 
-import { Button, Result } from '@amset/ui'
+import { Button, Result } from '@amset-ui/react'
 import { useEffect, type ReactNode } from 'react'
 
 interface Props {

@@ -1,4 +1,4 @@
-import type { Holiday, OnboardingStep, Step, TimelineTask, WeekAgendaEvent, WeekSchedule, YearAgendaEvent } from '@amset/ui'
+import type { Holiday, OnboardingStep, Step, TimelineTask, WeekAgendaEvent, WeekSchedule, YearAgendaEvent } from '@amset-ui/react'
 
 import { dayFromToday } from './today'
 

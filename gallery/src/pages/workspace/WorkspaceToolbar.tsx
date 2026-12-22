@@ -2,7 +2,7 @@ import {
   ActionMenu, BarGroup, BarSeparator, Button, ButtonGroup, ButtonGroupSeparator, ButtonGroupText, Dropdown,
   HelpCircleIcon, IconButton, IconButtonLink, MenuItem, Redo2Icon, Spacer, SplitButton, Stack, Toolbar, Undo2Icon,
   ZoomInIcon, ZoomOutIcon, type MenuAction,
-} from '@amset/ui'
+} from '@amset-ui/react'
 import { useState, type ReactNode } from 'react'
 
 import { EXPORT_ACTIONS, MORE_ACTIONS } from '../../data/workspace'

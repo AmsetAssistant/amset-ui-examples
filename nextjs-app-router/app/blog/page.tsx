@@ -1,4 +1,4 @@
-import { Card, FormattedDate, Link, PageHeader, Stack, Text } from '@amset/ui'
+import { Card, FormattedDate, Link, PageHeader, Stack, Text } from '@amset-ui/react'
 import type { ReactNode } from 'react'
 
 import { allPosts, postPath } from '../catalog'

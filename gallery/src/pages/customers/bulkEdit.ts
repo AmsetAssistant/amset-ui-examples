@@ -1,4 +1,4 @@
-import type { BulkChange, BulkField, BulkValue } from '@amset/ui'
+import type { BulkChange, BulkField, BulkValue } from '@amset-ui/react'
 
 import { OWNERS, PLANS, STATUSES, type Customer, type CustomerStatus, type Owner, type Plan } from '../../data/customers'
 
